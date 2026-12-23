@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>新嘉小勇士闖關｜教師研習簡報</title>
+<style>
+:root{--pur:#46178f;--ink:#2d1b69;--red:#e21b3c;--blue:#1368ce;--yel:#d89e00;--grn:#26890c;--soft:#f4f0ff}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;background:#1a0b3b;overflow:hidden;font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;color:var(--ink)}
+#stage{position:absolute;left:50%;top:50%;width:1600px;height:900px;transform-origin:center;}
+.s{position:absolute;inset:0;display:none;flex-direction:column;padding:70px 96px 80px;background:#fff;border-radius:6px;overflow:hidden}
+.s.on{display:flex;animation:in .45s ease}
+@keyframes in{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.s.dark{background:radial-gradient(circle at 20% 15%,#7b3fe4 0,transparent 45%),radial-gradient(circle at 85% 90%,#1368ce 0,transparent 45%),linear-gradient(135deg,#3b0f86,#25095a);color:#fff}
+.kick{font-size:26px;font-weight:900;color:var(--pur);letter-spacing:2px;margin-bottom:10px}
+.dark .kick{color:#ffd23f}
+h1{font-size:96px;line-height:1.12;font-weight:900}
+h2{font-size:62px;line-height:1.2;font-weight:900;margin-bottom:34px}
+p,li{font-size:34px;line-height:1.6}
+.lead{font-size:38px;line-height:1.6;opacity:.92}
+ul.b{list-style:none;display:flex;flex-direction:column;gap:18px}
+ul.b li{padding-left:52px;position:relative}
+ul.b li::before{content:"";position:absolute;left:8px;top:.55em;width:22px;height:22px;border-radius:6px;background:var(--pur);transform:rotate(45deg)}
+b,.hl{color:var(--pur)}.dark b{color:#ffd23f}
+.grid{display:grid;gap:28px;flex:1;align-content:start}
+.g2{grid-template-columns:1fr 1fr}.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}
+.card{background:var(--soft);border-radius:28px;padding:30px 32px;display:flex;flex-direction:column;gap:12px}
+.card .ic{font-size:64px;line-height:1}
+.card h3{font-size:36px;font-weight:900}
+.card p{font-size:27px;line-height:1.55}
+.card.c1{background:#ffe4e8}.card.c2{background:#e0edff}.card.c3{background:#fff4d1}.card.c4{background:#e1f7d9}
+.steps{display:flex;flex-direction:column;gap:20px}
+.step{display:flex;gap:28px;align-items:flex-start}
+.num{flex:none;width:72px;height:72px;border-radius:50%;background:var(--pur);color:#fff;font-size:38px;font-weight:900;display:grid;place-items:center}
+.step h3{font-size:36px;font-weight:900;margin-top:6px}
+.step p{font-size:28px;line-height:1.5;opacity:.85}
+.flow{display:flex;align-items:stretch;gap:18px;margin-top:10px}
+.flow .box{flex:1;border-radius:26px;padding:28px 22px;text-align:center;color:#fff;display:flex;flex-direction:column;gap:10px;justify-content:center}
+.flow .box .ic{font-size:66px}.flow .box h3{font-size:36px;font-weight:900}.flow .box p{font-size:24px;line-height:1.45;opacity:.95}
+.flow .ar{align-self:center;font-size:54px;color:#c4b5fd;font-weight:900}
+.tip{margin-top:auto;background:#fff7d6;border-left:12px solid var(--yel);border-radius:16px;padding:18px 26px;font-size:28px;line-height:1.5}
+.dark .tip{background:rgba(255,255,255,.12);border-color:#ffd23f}
+.warn{background:#ffe4e8;border-color:var(--red)}
+.foot{position:absolute;left:96px;bottom:28px;font-size:20px;opacity:.5}
+.pg{position:absolute;right:40px;bottom:28px;font-size:20px;opacity:.5;font-weight:700}
+.tag{display:inline-block;padding:4px 18px;border-radius:99px;background:var(--pur);color:#fff;font-size:24px;font-weight:900;vertical-align:middle}
+.mock{background:#1f0b4d;border-radius:24px;padding:26px;color:#fff;font-size:24px;box-shadow:0 20px 50px rgba(70,23,143,.35)}
+.mock .bar{display:flex;gap:8px;margin-bottom:16px}.mock .bar i{width:14px;height:14px;border-radius:50%;background:#ffffff40}
+.code{font:900 54px ui-monospace,Menlo,monospace;letter-spacing:10px;background:#fff;color:var(--pur);border-radius:16px;padding:10px 26px;display:inline-block}
+table.t{width:100%;border-collapse:separate;border-spacing:0 10px;font-size:28px}
+table.t td{background:var(--soft);padding:16px 22px}table.t td:first-child{border-radius:16px 0 0 16px;font-weight:900;width:30%}table.t td:last-child{border-radius:0 16px 16px 0}
+.crs{display:flex;gap:22px;justify-content:center;align-items:flex-end}
+.cr{display:flex;flex-direction:column;align-items:center;gap:6px;font-size:24px;font-weight:900}
+.cr .sv{width:170px;height:170px}.cr .sv svg{width:100%;height:100%}
+.evo{display:flex;align-items:flex-end;justify-content:center;gap:10px}
+.evo .cr .sv{width:220px;height:220px}.evo .ar{font-size:50px;color:#c4b5fd;margin-bottom:90px}
+.qa{display:flex;flex-direction:column;gap:20px}
+.qa div{background:var(--soft);border-radius:20px;padding:20px 28px}
+.qa h3{font-size:30px;font-weight:900;color:var(--pur)}.qa p{font-size:26px;line-height:1.5;margin-top:4px}
+.lk{display:inline-block;background:var(--pur);color:#fff!important;text-decoration:none;font-weight:900;font-size:24px;padding:6px 18px;border-radius:999px;box-shadow:0 4px 0 rgba(0,0,0,.18);white-space:nowrap}
+.lk:hover{filter:brightness(1.15)}
+.dlbox{margin-top:44px;display:flex;flex-direction:column;align-items:flex-start;gap:18px}
+.dl{display:inline-block;background:#ffd23f;color:#2d1b69!important;text-decoration:none;font-weight:900;font-size:40px;padding:18px 40px;border-radius:999px;box-shadow:0 8px 0 rgba(0,0,0,.25)}
+.dl:hover{filter:brightness(1.08);transform:translateY(-2px)}
+.dlbox p{font-size:26px;line-height:1.7;opacity:.95;margin:0}
+.frdemo{display:flex;flex-direction:column;gap:14px;margin:4px 0}
+.frdemo>div{display:flex;align-items:center;gap:16px;font-size:28px}
+.frdemo .raw{background:#fff;border-radius:10px;padding:4px 14px;font-size:24px}
+.frdemo .ar2{color:#a78bfa;font-weight:900}.frdemo .frx{font-size:44px;font-weight:900;color:var(--pur)}
+.dexg{display:grid;grid-template-columns:1fr;grid-template-rows:repeat(3,1fr);gap:14px;flex:1;min-height:0}
+.dexrow{display:grid;grid-template-columns:250px 1fr 60px 1fr 60px 1fr;align-items:center;background:var(--soft);border-radius:24px;padding:4px 30px}
+.dexrow .lb{font-size:34px;font-weight:900;text-align:left;line-height:1.3}.dexrow .lb small{display:block;font-size:17px;color:#7c6aa8;font-weight:700;margin-top:4px}
+.dexrow .ar{font-size:34px;color:#a78bfa;text-align:center;font-weight:900}
+.dexrow .c{display:flex;align-items:center;justify-content:center;gap:14px;font-size:26px;font-weight:900;line-height:1.3}
+.dexrow .c small{display:block;font-size:17px;color:#7c6aa8;font-weight:700}
+.dexrow .c .sv{width:170px;height:170px;flex:none}.dexrow .c .sv svg{width:100%;height:100%}
+/* 控制列 */
+#nav{position:fixed;left:50%;bottom:14px;transform:translateX(-50%);display:flex;gap:10px;align-items:center;z-index:9;opacity:.25;transition:.2s}
+#nav:hover{opacity:1}
+#nav button{white-space:nowrap;border:0;border-radius:12px;padding:10px 16px;font-size:18px;font-weight:900;background:#fff;color:var(--pur);cursor:pointer;font-family:inherit}
+#nav span{white-space:nowrap;color:#fff;font-weight:900;font-size:18px;min-width:70px;text-align:center}
+#prog{position:fixed;left:0;top:0;height:6px;background:linear-gradient(90deg,#ffd23f,#e21b3c);z-index:9;transition:width .3s}
+#ov{position:fixed;inset:0;background:rgba(20,6,50,.96);z-index:20;display:none;overflow:auto;padding:40px;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px;align-content:start}
+#ov.on{display:grid}
+#ov div{background:#fff;border-radius:14px;padding:16px 18px;cursor:pointer;font-weight:900;font-size:18px;color:var(--ink)}
+#ov div small{display:block;color:var(--pur);font-size:14px;margin-bottom:4px}
+#ov div.cur{outline:4px solid #ffd23f}
+@media print{
+  html,body{overflow:visible;background:#fff}#nav,#prog,#ov{display:none!important}
+  #stage{position:static;transform:none!important;width:auto;height:auto}
+  .s{display:flex!important;position:relative;width:1600px;height:900px;page-break-after:always;animation:none}
+  @page{size:1600px 900px;margin:0}
+}
+</style>
+</head>
+<body>
+<div id="prog"></div>
+<div id="stage">
+
+<!-- 1 封面 -->
+<section class="s dark" data-t="封面">
+  <div class="kick">教師研習｜課堂互動遊戲</div>
+  <h1>新嘉小勇士闖關<br><span style="font-size:60px">× Kahoot 試題匯入產生器</span></h1>
+  <p class="lead" style="margin-top:28px">幾分鐘出好題目，上課玩闖關遊戲<br>學生用平板搶答，答對越多夥伴當場進化</p>
+  <div class="crs" style="position:absolute;right:80px;bottom:110px;gap:6px">
+    <div class="cr"><div class="sv" data-cr="bat:2" style="width:200px;height:200px"></div></div>
+    <div class="cr"><div class="sv" data-cr="sjz:1"></div></div>
+    <div class="cr"><div class="sv" data-cr="rice:1" style="width:150px;height:150px"></div></div>
+  </div>
+  <div class="foot" style="opacity:.8">王朝杰主任製作</div>
+</section>
+
+<!-- 2 今天的內容 -->
+<section class="s" data-t="今天的內容">
+  <div class="kick">AGENDA</div>
+  <h2>今天會學到</h2>
+  <div class="grid g2">
+    <div class="card c1"><div class="ic">✍️</div><h3>1. 用產生器出題</h3><p>文字、考卷、拍照、AI 依課本出題，一鍵檢查答案</p></div>
+    <div class="card c2"><div class="ic">📤</div><h3>2. 輸出題目</h3><p>Kahoot 匯入檔、闖關遊戲、Word 紙本考卷</p></div>
+    <div class="card c3"><div class="ic">🎮</div><h3>3. 帶學生玩遊戲</h3><p>個人闖關、夥伴進化、成績分析</p></div>
+    <div class="card c4"><div class="ic">👩‍🏫</div><h3>4. 管理與分享</h3><p>新增關卡不用重新部署、分享範本讓老師建立自己的遊戲</p></div>
+  </div>
+</section>
+
+<!-- 3 整體流程 -->
+<section class="s" data-t="整體流程">
+  <div class="kick">BIG PICTURE</div>
+  <h2>整套工具怎麼串起來</h2>
+  <div class="flow">
+    <div class="box" style="background:var(--red)"><div class="ic">📄</div><h3>準備題目</h3><p>貼文字・上傳考卷<br>拍照・AI 出題</p></div>
+    <div class="ar">➜</div>
+    <div class="box" style="background:var(--blue)"><div class="ic">🔍</div><h3>檢查題目</h3><p>確認每題都有<br>正確答案</p></div>
+    <div class="ar">➜</div>
+    <div class="box" style="background:var(--yel)"><div class="ic">📤</div><h3>選擇輸出</h3><p>Kahoot・闖關遊戲<br>Word・Google 表單</p></div>
+    <div class="ar">➜</div>
+    <div class="box" style="background:var(--grn)"><div class="ic">🏆</div><h3>上課＆分析</h3><p>學生平板搶答<br>自動記錄答錯率</p></div>
+  </div>
+  <div class="tip">💡 產生器是一個 <b>HTML 檔</b>，用電腦瀏覽器打開就能用，不用安裝；題目只存在自己的電腦。　<a class='lk' href='generator.html' target='_blank'>🔗 打開產生器</a></div>
+</section>
+
+<!-- 4 輸入方式 -->
+<section class="s" data-t="產生器：四種輸入">
+  <div class="kick">STEP 1　準備題目</div>
+  <h2>四種方式把題目放進來</h2>
+  <div class="grid g4">
+    <div class="card c1"><div class="ic">✍️</div><h3>文字輸入</h3><p>直接貼上考卷文字，自動辨識題號、選項與答案</p><p><a class='lk' href='generator.html#text' target='_blank'>🔗 試試看</a></p></div>
+    <div class="card c2"><div class="ic">📁</div><h3>上傳檔案</h3><p>PDF、Word、圖片考卷，系統自動讀出文字再拆成題目</p><p><a class='lk' href='generator.html#file' target='_blank'>🔗 試試看</a></p></div>
+    <div class="card c3"><div class="ic">📷</div><h3>拍照辨識</h3><p>用電腦或平板鏡頭拍紙本考卷，立即轉成題目</p><p><a class='lk' href='generator.html#cam' target='_blank'>🔗 試試看</a></p></div>
+    <div class="card c4"><div class="ic">🤖</div><h3>AI 出題</h3><p>選年級、版本、科目與範圍，AI 自動上網找出版社資料出題</p><p><a class='lk' href='generator.html#ai' target='_blank'>🔗 試試看</a></p></div>
+  </div>
+  <div class="tip">💡 最快上手：先用「✍️ 文字輸入」貼一份舊考卷試試看。</div>
+</section>
+
+<!-- 5 AI 出題與教材 -->
+<section class="s" data-t="AI 依教材出題">
+  <div class="kick">STEP 1　進階</div>
+  <h2>上傳課本，AI 依單元出題</h2>
+  <div class="grid g2" style="grid-template-columns:1.15fr 1fr">
+    <div class="steps">
+      <div class="step"><div class="num">1</div><div><h3>設定 Gemini 金鑰（一次就好）</h3><p>右上角「⚙️ 設定」貼上免費金鑰，金鑰只存在你的瀏覽器</p></div></div>
+      <div class="step"><div class="num">2</div><div><h3>上傳課本，或勾「🌐 上網搜尋」</h3><p>有教材就依教材出題；沒教材時，只選年級、版本、科目、範圍，AI 自動上網找該版本的單元重點</p></div></div>
+      <div class="step"><div class="num">3</div><div><h3>勾選單元與題型</h3><p>單元、題型都可以複選，數學最多到第十單元</p></div></div>
+      <div class="step"><div class="num">4</div><div><h3>按「產生題目」</h3><p>只用你勾選單元的內容出題　<a class='lk' href='generator.html#ai' target='_blank'>🔗 打開 AI 出題</a></p></div></div>
+    </div>
+    <div class="card c2" style="justify-content:center">
+      <div class="ic">🧠</div><h3>小提醒</h3>
+      <p>・AI 出的題目<b>一定要人工檢查</b>再使用</p>
+      <p>・上網搜尋時，AI 會<b>自己重新編題</b>，不照抄網路試題，並列出參考來源</p>
+      <p>・模型會自動挑選最新可用的版本，停用時自動換一個</p>
+      <p>・錯誤訊息都會用中文說明原因與解法</p>
+    </div>
+  </div>
+</section>
+
+<!-- 6 檢查題目 -->
+<section class="s" data-t="檢查與編輯題目">
+  <div class="kick">STEP 2　檢查題目</div>
+  <h2>出題後，務必看一眼「檢查與編輯」</h2>
+  <div class="grid g3">
+    <div class="card c4"><div class="ic">✅</div><h3>全部正確</h3><p>每題都有題目、至少 2 個選項、有正確答案，才能順利輸出</p></div>
+    <div class="card c1"><div class="ic">⚠️</div><h3>自動提醒</h3><p>沒選正解、正解指向空白選項會標出來；題目超過 120 字、選項超過 75 字（Kahoot 上限）也會提醒</p></div>
+    <div class="card c3"><h3>分數自動排版</h3><div class="frdemo"><div><span class="raw">輸入 4/7</span><span class="ar2">➜</span><span class="frx">4/7</span></div><div><span class="raw">輸入 3又4/7</span><span class="ar2">➜</span><span class="frx">3又4/7</span></div></div><p>遊戲、Word 考卷、Kahoot 都會正確顯示</p></div>
+  </div>
+  <div class="tip">💡 每題可以改題型、插圖類型與解析（作答一律 20 秒）；解析會在公布答案時顯示給全班看。　<a class='lk' href='generator.html#edit' target='_blank'>🔗 看檢查與編輯</a></div>
+</section>
+
+<!-- 7 輸出 -->
+<section class="s" data-t="輸出方式">
+  <div class="kick">STEP 3　選擇輸出</div>
+  <h2>同一份題目，多種用法　<span style="font-size:30px;vertical-align:middle"><a class='lk' href='generator.html#output' target='_blank'>🔗 打開輸出區</a></span></h2>
+  <table class="t">
+    <tr><td>🟣 Kahoot 匯入檔</td><td>下載 .xlsx → Kahoot 建立測驗 →「匯入試算表」</td></tr>
+    <tr><td>🎮 闖關遊戲</td><td>按「📋 複製題庫」→ 貼到遊戲試算表新分頁，就多一組關卡</td></tr>
+    <tr><td>👀 預覽遊戲畫面</td><td>不用部署，先在電腦上看題目在遊戲裡的樣子</td></tr>
+    <tr><td>📄 Word 紙本考卷</td><td>一鍵產生可列印的考卷，分數也會正確排版</td></tr>
+    <tr><td>💾 題目備份</td><td>JSON 備份，下次可以再載入修改</td></tr>
+  </table>
+</section>
+
+<!-- 8 分隔：遊戲 -->
+<section class="s dark" data-t="遊戲介紹">
+  <div class="kick">PART 2</div>
+  <h1>新嘉小勇士闖關</h1>
+  <p class="lead" style="margin-top:20px">Kahoot 風格的闖關課堂遊戲（新嘉國小版）<br>大螢幕主持、學生用平板作答</p>
+  <div class="crs" style="margin-top:auto">
+    <div class="cr"><div class="sv" data-cr="bat:1"></div>黃金蝙蝠</div>
+    <div class="cr"><div class="sv" data-cr="sjz:1"></div>宋江陣娃娃</div>
+    <div class="cr"><div class="sv" data-cr="rice:1"></div>米寶</div>
+  </div>
+</section>
+
+<!-- 9 開始上課 -->
+<section class="s" data-t="開始上課">
+  <div class="kick">上課前 1 分鐘</div>
+  <h2>老師端：打開遊戲網址</h2>
+  <div class="grid g2" style="grid-template-columns:1.1fr 1fr">
+    <div class="steps">
+      <div class="step"><div class="num">1</div><div><h3>電腦接上大螢幕，開啟遊戲網址</h3><p>建議用 Chrome，按右上角 ⛶ 進入全螢幕</p></div></div>
+      <div class="step"><div class="num">2</div><div><h3>用自己的遊戲網址</h3><p>每位老師有自己的網址，建議加入書籤</p></div></div>
+      <div class="step"><div class="num">3</div><div><h3>選擇題庫，按「開始闖關」</h3><p>可勾選題目隨機、選項隨機</p></div></div>
+      <div class="step"><div class="num">4</div><div><h3>點一下畫面開啟音樂</h3><p>瀏覽器規定點擊後才能播放聲音</p></div></div>
+    </div>
+    <div class="mock" style="align-self:center;text-align:center">
+      <div class="bar"><i></i><i></i><i></i></div>
+      <div style="font-size:26px;font-weight:900;margin-bottom:12px">📱 平板掃描 QR Code 或開啟網址，輸入 PIN</div>
+      <div class="code" style="font-size:72px">341188</div>
+      <div style="margin-top:16px;opacity:.75;font-size:22px">大廳畫面：學生加入後，按「開始冒險 ▶」</div>
+    </div>
+  </div>
+</section>
+
+<!-- 10 個人闖關 -->
+<section class="s" data-t="個人闖關">
+  <div class="kick">GAME MODE</div>
+  <h2>只有一種模式：個人闖關</h2>
+  <div class="grid g2">
+    <div class="card c1"><div class="ic">🏁</div><h3>個人闖關</h3><p>學生用平板加入、挑選夥伴。答對就跳上下一座浮島，看誰最先抵達終點！</p><p><span class="tag">個人賽</span> <span class="tag" style="background:var(--blue)">需平板</span></p></div>
+    <div class="card c3"><div class="ic">🧸</div><h3>簡單好上手</h3><p>只有 2D 畫面，舊電腦、舊平板也跑得順。</p></div>
+  </div>
+</section>
+
+<!-- 11 學生加入 -->
+<section class="s" data-t="學生加入">
+  <div class="kick">學生端</div>
+  <h2>學生 3 步驟加入</h2>
+  <div class="flow">
+    <div class="box" style="background:var(--blue)"><div class="ic">📱</div><h3>掃 QR Code</h3><p>或開網址輸入<br>大螢幕上的 6 位數 PIN</p></div>
+    <div class="ar">➜</div>
+    <div class="box" style="background:var(--pur)"><div class="ic">🙋</div><h3>輸入暱稱</h3><p>例如座號＋名字<br>每場重新開始</p></div>
+    <div class="ar">➜</div>
+    <div class="box" style="background:var(--grn)"><div class="ic">🦇</div><h3>選夥伴</h3><p>黃金蝙蝠、宋江陣娃娃、米寶<br>三選一</p></div>
+  </div>
+  <div class="tip">💡 人數到齊後，老師按「開始冒險 ▶」。每題時間到或全部作答完，會自動公布答案與解析。</div>
+</section>
+
+<!-- 12 夥伴進化 -->
+<section class="s" data-t="夥伴與進化">
+  <div class="kick">夥伴系統</div>
+  <h2>這一場答對越多，夥伴當場進化</h2>
+  <div class="evo">
+    <div class="cr"><div class="sv" data-cr="rice:0"></div>米寶寶</div><div class="ar">➜</div>
+    <div class="cr"><div class="sv" data-cr="rice:1"></div>稻香米寶</div><div class="ar">➜</div>
+    <div class="cr"><div class="sv" data-cr="rice:2"></div>金穗米寶</div>
+  </div>
+  <div class="grid g3" style="margin-top:24px">
+    <div class="card c3"><h3>⭐ 怎麼計分</h3><p>每題固定 <b>20 秒</b>，答對得 <b>1 分</b>，不比速度，慢慢想也沒關係</p></div>
+    <div class="card c2"><h3>🌱 什麼時候進化</h3><p>答對全部題數的 <b>1/3</b> 進化成成長期、<b>2/3</b> 進化成究極期；平板上會播放簡短進化動畫</p></div>
+    <div class="card c4"><h3>🔄 每場重新開始</h3><p>不用記暱稱，每一場大家都從幼年期出發</p></div>
+  </div>
+</section>
+
+<!-- 12b 全部夥伴進化圖 -->
+<section class="s" data-t="全部夥伴進化圖">
+  <div class="kick">夥伴圖鑑</div>
+  <h2 style="margin-bottom:14px">3 種夥伴・3 個進化階段</h2>
+  <div class="dexg" id="dexg"></div>
+</section>
+
+<!-- 14 新增關卡 -->
+<section class="s" data-t="新增關卡">
+  <div class="kick">不用重新部署・網址不變</div>
+  <h2>新增一組關卡，5 個步驟</h2>
+  <div class="steps">
+    <div class="step"><div class="num">1</div><div><h3>在產生器準備題目，確認 ✅ 全部正確</h3></div></div>
+    <div class="step"><div class="num">2</div><div><h3>按「📋 複製題庫」</h3><p>分數會保持文字，貼到試算表不會變成日期　<a class='lk' href='generator.html#output' target='_blank'>🔗 打開產生器輸出區</a></p></div></div>
+    <div class="step"><div class="num">3</div><div><h3>試算表選單「🎮 課堂遊戲 → ➕ 新增空白題庫分頁」</h3><p>輸入名稱，例如「分數單元」，自動建立「題庫_分數單元」</p></div></div>
+    <div class="step"><div class="num">4</div><div><h3>點 A1 儲存格，貼上（Ctrl＋V／⌘＋V）</h3></div></div>
+    <div class="step"><div class="num">5</div><div><h3>重新整理遊戲網頁，「🗂️ 選擇題庫」就會出現新關卡</h3></div></div>
+  </div>
+</section>
+
+<!-- 15 分享給老師：管理者 -->
+<section class="s" data-t="分享給老師（管理者）">
+  <div class="kick">管理者專用</div>
+  <h2>分享給老師：每人一套自己的遊戲</h2>
+  <div class="grid g2" style="grid-template-columns:1.1fr 1fr">
+    <div class="steps">
+      <div class="step"><div class="num">1</div><div><h3>打開「老師範本」試算表</h3><p>在管理者的 Google 雲端硬碟</p></div></div>
+      <div class="step"><div class="num">2</div><div><h3>右上角「共用」加入老師 Email</h3><p>權限選「檢視者」；只有加入的老師能建立副本</p></div></div>
+      <div class="step"><div class="num">3</div><div><h3>把「建立副本」連結傳給老師</h3><p>網址結尾是 <b>/copy</b>，可貼到 LINE 或 Email</p></div></div>
+      <div class="step"><div class="num">4</div><div><h3>產生器 HTML 檔一起分享</h3><p>老師用電腦瀏覽器打開就能出題　<a class='lk' href='generator.html' target='_blank'>🔗 打開產生器</a></p></div></div>
+    </div>
+    <div class="card c3" style="justify-content:center">
+      <h3>🛡️ 重點觀念</h3>
+      <p>・每位老師有<b>自己的試算表、題庫、成績與遊戲網址</b>，資料完全分開</p>
+            <p>・範本會隨管理者更新；舊副本要新功能需重新建立</p>
+    </div>
+  </div>
+</section>
+
+<!-- 16 老師建立自己的遊戲 -->
+<section class="s" data-t="老師建立自己的遊戲">
+  <div class="kick">給受邀老師・第一次約 5 分鐘</div>
+  <h2>建立自己的遊戲網址</h2>
+  <div class="steps">
+    <div class="step"><div class="num">1</div><div><h3>打開管理者給的連結 → 按「建立副本」</h3><p>遊戲程式會一起複製；副本自動放好「題庫_範例」和「設定」</p></div></div>
+    <div class="step"><div class="num">2</div><div><h3>選單「🎮 課堂遊戲 → 🚀 建立我的遊戲網址」</h3><p>沒看到選單就重新整理一次；畫面會一步一步帶你做</p></div></div>
+    <div class="step"><div class="num">3</div><div><h3>Apps Script「部署 → 新增部署作業 → 網頁應用程式」</h3><p>執行身分「我」、存取權「所有人」→ 部署 → 授權（進階 → 前往 → 允許）</p></div></div>
+    <div class="step"><div class="num">4</div><div><h3>複製網頁應用程式網址，加入書籤</h3><p>這就是你自己的遊戲網址；之後新增題目只要改自己的試算表</p></div></div>
+  </div>
+</section>
+
+<!-- 17 成績分析 -->
+<section class="s" data-t="成績與分析">
+  <div class="kick">課後</div>
+  <h2>遊戲結束，資料自動進試算表</h2>
+  <div class="grid g2">
+    <div class="card c2"><div class="ic">📝</div><h3>成績紀錄</h3><p>每位學生每一題的作答、對錯與得分</p></div>
+    <div class="card c1"><div class="ic">📊</div><h3>答錯率分析</h3><p>哪一題全班最常錯，作為補救教學依據</p></div>
+  </div>
+  <div class="tip">💡 選單「📝 由目前題庫分頁建立 Google 表單測驗」，可把同一組題目變成回家作業。</div>
+</section>
+
+<!-- 18 結尾 -->
+<section class="s dark" data-t="結尾">
+  <div class="kick">一起來試玩！</div>
+  <h1>讓每一堂複習<br>都像冒險</h1>
+  <p class="lead" style="margin-top:28px">現場示範：老師開遊戲 → 大家用手機加入 → 一起挑戰</p>
+  <div class="dlbox">
+    <a class='dl' download='Kahoot試題匯入產生器.html' href='generator.html'>⬇️ 下載試題匯入產生器</a>
+    <p>下載後存在電腦裡，用 Chrome 打開就能出題，不用安裝<br>也可以先 <a class='lk' href='generator.html' target='_blank'>🔗 直接線上使用</a></p>
+  </div>
+  <div class="crs" style="position:absolute;right:80px;bottom:100px">
+    <div class="cr"><div class="sv" data-cr="bat:2" style="width:190px;height:190px"></div></div>
+    <div class="cr"><div class="sv" data-cr="sjz:2" style="width:210px;height:210px"></div></div>
+    <div class="cr"><div class="sv" data-cr="rice:2" style="width:190px;height:190px"></div></div>
+  </div>
+  <div class="foot" style="opacity:.8">王朝杰主任製作</div>
+</section>
+
+</div>
+<div id="nav"><button id="pv">◀ 上一頁</button><span id="no">1 / 1</span><button id="nx">下一頁 ▶</button><button id="ovb" title="目錄（O）">☰ 目錄</button><button id="fs" title="全螢幕（F）">⛶</button></div>
+<div id="ov"></div>
+<script>
+/* ===== 新嘉小勇士：3 種夥伴 × 3 階進化（2D SVG） ===== */
+const SPECIES = [
+  { id: 'bat', el: '🦇', color: '#f5b301', dark: '#a16207', accent: '#fff3b0', belly: '#fde68a', names: ['小金蝠', '金翼蝠', '黃金蝠王'], desc: '耳朵最靈，夜空中閃閃發亮！' },
+  { id: 'sjz', el: '🥁', color: '#dc2626', dark: '#7f1d1d', accent: '#facc15', belly: '#fff7ed', skin: '#ffe0bd', names: ['宋江小娃', '宋江武娃', '宋江大將'], desc: '陣頭威風，團結力量大！' },
+  { id: 'rice', el: '🌾', color: '#fff8e7', dark: '#d4a373', accent: '#facc15', belly: '#ffffff', leaf: '#65a30d', names: ['米寶寶', '稻香米寶', '金穗米寶'], desc: '粒粒皆辛苦，越學越飽滿。' }
+];
+const EVO_LABEL = ['幼年期', '成長期', '究極期'];
+const MAX_STAGE = EVO_LABEL.length - 1;
+const clampStage = s => Math.max(0, Math.min(MAX_STAGE, s | 0));
+function speciesOf(id) { return SPECIES.find(s => s.id === id) || SPECIES[0]; }
+/* 本場答對題數達全部的 1/3 進化成成長期、2/3 進化成究極期（每場重新開始，不跨場累積） */
+function stageForOk(nOk, nQ) { nQ = Math.max(1, nQ || 1); return nOk >= Math.max(2, Math.ceil(nQ * 2 / 3)) ? 2 : nOk >= Math.max(1, Math.ceil(nQ / 3)) ? 1 : 0; }
+const EVO_RULE = ['一開始', '答對 1/3 題', '答對 2/3 題'];
+function creatureName(id, stage) { return speciesOf(id).names[clampStage(stage)]; }
+
+/* ---------- 圖鑑資料 ---------- */
+const SPECIES_INFO = {
+  bat: {
+    type: '金', nature: '機靈・敏銳', h: 0.3, w: 0.5,
+    base: { hp: 46, atk: 50, def: 42, spd: 68, wis: 60, luck: 58 },
+    ability: ['順風耳', '大大的耳朵能聽見最小的聲音，上課最專心。'],
+    skills: [['金光拍翅', '拍動小翅膀，灑下一陣金色亮粉。'], ['超音波雷達', '發出聽不見的聲波，找出正確答案的方向。'], ['黃金夜空', '展開巨大金翼，把整片夜空照亮。']],
+    dex: ['毛色金黃的小蝙蝠，白天喜歡倒掛在樹上睡午覺。', '翅膀變得又大又亮，飛過的地方會留下一道金光。', '傳說中的黃金蝠王，守護著校園，讓每個孩子都平安長大。']
+  },
+  sjz: {
+    type: '武', nature: '勇敢・團結', h: 0.5, w: 12,
+    base: { hp: 60, atk: 66, def: 58, spd: 52, wis: 46, luck: 50 },
+    ability: ['陣頭精神', '聽到鑼鼓聲就精神百倍，和夥伴一起越戰越勇。'],
+    skills: [['木棍旋風', '揮舞小木棍，轉出一陣小旋風。'], ['雙劍連舞', '雙手各拿一把寶劍，舞出閃亮的劍光。'], ['令旗號令', '一手大刀、一手令旗，帶領全隊一起向前衝！']],
+    dex: ['剛開始學陣頭的小娃娃，臉上畫著可愛的臉譜。', '練好了基本功，雙手拿劍時威風凜凜。', '左手大刀、右手令旗的大將，令旗一揮，整個陣頭都跟著動起來。']
+  },
+  rice: {
+    type: '稻', nature: '樸實・努力', h: 0.2, w: 0.3,
+    base: { hp: 56, atk: 44, def: 54, spd: 48, wis: 58, luck: 66 },
+    ability: ['粒粒飽滿', '每天努力學一點點，身體就會變得更飽滿。'],
+    skills: [['發芽衝刺', '頭上的小芽一抖，衝得又快又遠。'], ['稻香飄飄', '散發好聞的稻香，讓大家心情變好。'], ['金穗豐收', '金黃稻穗閃閃發光，帶來大豐收！']],
+    dex: ['剛從稻田裡跳出來的小米粒，頭上冒出一株嫩芽。', '嫩芽長成了稻稈，走起路來會飄出淡淡稻香。', '頭頂結滿金黃稻穗、披著紅色披風，是田裡最飽滿、最閃亮的米寶。']
+  }
+};
+SPECIES.forEach(s => { s.info = SPECIES_INFO[s.id]; });
+/* ---------- 2D SVG ---------- */
+function creatureSVG(id, stage, opt) {
+  opt = opt || {};
+  const s = speciesOf(id); stage = clampStage(stage);
+  const O = 'stroke="#2d1b69" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"';
+  const sc = s.id === 'rice' ? [0.84, 0.92, 0.94][stage] : [0.84, 0.95, 1.06][stage];
+  const hr = s.id === 'rice' ? 42 : 41;
+  const uid = 'g' + Math.random().toString(36).slice(2, 8);
+  const hy = 86, top = hy - hr, ey = hy - 2;
+  const mirror = d => d.replace(/(-?\d+(?:\.\d+)?) (-?\d+(?:\.\d+)?)/g, (m, x, y) => (200 - x) + ' ' + y);
+  let back = '', mid = '', front = '';
+  // 光環（究極期）
+  if (stage === 2) back += `<defs><radialGradient id="${uid}"><stop offset="0" stop-color="${s.accent}" stop-opacity=".9"/><stop offset="1" stop-color="${s.accent}" stop-opacity="0"/></radialGradient></defs><circle cx="100" cy="105" r="96" fill="url(#${uid})"><animate attributeName="r" values="88;98;88" dur="2s" repeatCount="indefinite"/></circle>`;
+
+  /* --- 黃金蝙蝠：翅膀與尖耳 --- */
+  if (s.id === 'bat') {
+    const w = 46 + stage * 14, up = 74 - stage * 10;
+    const L = `M66 112 L${66 - w} ${up} Q${66 - w * .8} 106 ${66 - w * .62} 114 Q${66 - w * .45} 104 ${66 - w * .3} 122 Q${66 - w * .16} 114 68 132 Z`;
+    back += `<path d="${L}" fill="${s.dark}" ${O}/><path d="${mirror(L)}" fill="${s.dark}" ${O}/>`;
+    if (stage >= 1) back += `<path d="M66 116 L${66 - w * .8} ${up + 8} L${66 - w * .5} 112 Z" fill="${s.accent}" opacity=".7"/><path d="M134 116 L${134 + w * .8} ${up + 8} L${134 + w * .5} 112 Z" fill="${s.accent}" opacity=".7"/>`;
+  }
+
+  /* --- 金穗米寶：紅色披風（究極期） --- */
+  if (s.id === 'rice' && stage === 2) back += `<path d="M52 92L70 112Q100 104 130 112L148 92L150 116Q166 140 176 176Q160 166 146 178Q132 166 118 180Q100 168 82 180Q68 166 54 178Q40 166 24 176Q34 140 50 116Z" fill="#dc2626" ${O}/><path d="M60 124Q100 112 140 124L160 168Q100 150 40 168Z" fill="#991b1b" opacity=".5"/><path d="M52 92L70 112M148 92L130 112" stroke="${s.accent}" stroke-width="4" stroke-linecap="round"/>`;
+  // 身體
+  mid += `<ellipse cx="100" cy="176" rx="50" ry="9" fill="#000" opacity=".15"/>`;
+  mid += `<ellipse cx="78" cy="168" rx="16" ry="9" fill="${s.dark}" ${O}/><ellipse cx="122" cy="168" rx="16" ry="9" fill="${s.dark}" ${O}/>`;
+  mid += `<ellipse cx="100" cy="138" rx="44" ry="36" fill="${s.color}" ${O}/>`;
+  if (s.id === 'sjz') {
+    mid += `<path d="M84 104L100 128L116 104" fill="${s.belly}" ${O}/><rect x="58" y="138" width="84" height="12" rx="5" fill="${s.accent}" ${O}/>`;
+  } else mid += `<ellipse cx="100" cy="146" rx="27" ry="22" fill="${s.belly}"/>`;
+  if (s.id === 'rice') mid += `<path d="M64 150Q100 166 136 150" fill="none" stroke="${s.leaf}" stroke-width="5" stroke-linecap="round"/>`;
+
+  // 頭部後方配件
+  if (s.id === 'bat') {
+    const e = 22 + stage * 6;
+    mid += `<path d="M68 ${hy - 18}L60 ${top - e}L94 ${top + 6}Z" fill="${s.color}" ${O}/><path d="M132 ${hy - 18}L140 ${top - e}L106 ${top + 6}Z" fill="${s.color}" ${O}/>`;
+    mid += `<path d="M70 ${hy - 24}L66 ${top - e + 14}L86 ${top + 6}Z" fill="#fb7185" opacity=".6"/><path d="M130 ${hy - 24}L134 ${top - e + 14}L114 ${top + 6}Z" fill="#fb7185" opacity=".6"/>`;
+  }
+  if (s.id === 'rice') {
+    // 頭上的芽 → 稻稈 → 金色稻穗
+    if (stage === 0) mid += `<path d="M100 ${top + 4}V${top - 18}" stroke="${s.leaf}" stroke-width="5" stroke-linecap="round"/><ellipse cx="88" cy="${top - 20}" rx="13" ry="6" transform="rotate(-25 88 ${top - 20})" fill="#86efac" ${O}/><ellipse cx="112" cy="${top - 20}" rx="13" ry="6" transform="rotate(25 112 ${top - 20})" fill="#86efac" ${O}/>`;
+    else {
+      const hgt = stage === 1 ? 30 : 34;
+      mid += `<path d="M100 ${top + 4}Q98 ${top - hgt * .6} 112 ${top - hgt}" fill="none" stroke="${s.leaf}" stroke-width="5" stroke-linecap="round"/><ellipse cx="84" cy="${top - 12}" rx="16" ry="5" transform="rotate(-30 84 ${top - 12})" fill="#86efac" ${O}/>`;
+      const n = stage === 1 ? 4 : 7, gc = stage === 1 ? '#d9f99d' : s.accent;
+      for (let i = 0; i < n; i++) { const t = i / (n - 1), x = 112 + t * (stage === 1 ? 14 : 30), y = top - hgt + t * (stage === 1 ? 10 : 30); mid += `<ellipse cx="${x}" cy="${y}" rx="6" ry="9" transform="rotate(${-30 + t * 50} ${x} ${y})" fill="${gc}" ${O}/>`; }
+    }
+  }
+  // 頭
+  if (s.id === 'rice') mid += `<ellipse cx="100" cy="${hy}" rx="${hr - 2}" ry="${hr + 4}" fill="${s.color}" ${O}/>`;
+  else mid += `<circle cx="100" cy="${hy}" r="${hr}" fill="${s.id === 'sjz' ? s.skin : s.color}" ${O}/>`;
+  if (s.id === 'bat') mid += `<path d="M70 ${hy + 8}Q100 ${hy + 42} 130 ${hy + 8}Q118 ${hy + 22} 100 ${hy + 20}Q82 ${hy + 22} 70 ${hy + 8}Z" fill="${s.belly}"/>`;
+  if (s.id === 'sjz') {
+    // 臉譜：額頭紅色、眉心金紋、眼眶白
+    mid += `<path d="M61 ${hy - 6}Q64 ${top + 2} 100 ${top}Q136 ${top + 2} 139 ${hy - 6}Q120 ${hy - 14} 100 ${hy - 4}Q80 ${hy - 14} 61 ${hy - 6}Z" fill="${s.color}"/>`;
+    mid += `<path d="M100 ${top + 6}L106 ${hy - 14}L100 ${hy - 6}L94 ${hy - 14}Z" fill="${s.accent}"/>`;
+    mid += `<ellipse cx="84" cy="${ey}" rx="14" ry="12" fill="#fff"/><ellipse cx="116" cy="${ey}" rx="14" ry="12" fill="#fff"/>`;
+    // 頭巾
+    mid += `<path d="M60 ${hy - 14}Q100 ${hy - 30} 140 ${hy - 14}" fill="none" stroke="#1f2937" stroke-width="8" stroke-linecap="round"/><path d="M138 ${hy - 14}L156 ${hy - 4}L150 ${hy + 12}Z" fill="#1f2937"/>`;
+    if (stage === 0) mid += `<circle cx="100" cy="${top - 6}" r="12" fill="#1f2937" ${O}/>`;
+  }
+  // 臉
+  front += `<ellipse cx="84" cy="${ey}" rx="9" ry="${stage >= 2 ? 9 : 11}" fill="#2d1b69"/><ellipse cx="116" cy="${ey}" rx="9" ry="${stage >= 2 ? 9 : 11}" fill="#2d1b69"/><circle cx="87" cy="${ey - 4}" r="3.5" fill="#fff"/><circle cx="119" cy="${ey - 4}" r="3.5" fill="#fff"/>`;
+  if (s.id === 'sjz') front += `<path d="M70 ${ey - 16}L94 ${ey - 10}M130 ${ey - 16}L106 ${ey - 10}" stroke="#111" stroke-width="6" stroke-linecap="round"/>`;
+  else if (stage >= 2) front += `<path d="M73 ${ey - 16}L93 ${ey - 11}M127 ${ey - 16}L107 ${ey - 11}" stroke="#2d1b69" stroke-width="5" stroke-linecap="round"/>`;
+  front += `<ellipse cx="72" cy="${ey + 14}" rx="7" ry="4" fill="#fb7185" opacity=".7"/><ellipse cx="128" cy="${ey + 14}" rx="7" ry="4" fill="#fb7185" opacity=".7"/>`;
+  front += `<path d="M92 ${ey + 14}Q100 ${ey + 22} 108 ${ey + 14}" fill="none" stroke="#2d1b69" stroke-width="4" stroke-linecap="round"/>`;
+  if (s.id === 'bat') front += `<path d="M93 ${ey + 16}L96 ${ey + 23}L99 ${ey + 17}M101 ${ey + 17}L104 ${ey + 23}L107 ${ey + 16}" fill="#fff" stroke="#2d1b69" stroke-width="2"/>`;
+  // 宋江陣兵器：木棍 → 雙劍 → 大刀＋令旗
+  if (s.id === 'sjz') {
+    const sword = `<path d="M150 118L168 50L174 46L172 54L156 120Z" fill="#e5e7eb" ${O}/><path d="M142 114L164 124" stroke="${s.accent}" stroke-width="7" stroke-linecap="round"/><path d="M152 122L146 142" stroke="#7c4a1e" stroke-width="7" stroke-linecap="round"/>`;
+    const handR = `<circle cx="148" cy="132" r="10" fill="${s.skin}" ${O}/>`, handL = `<circle cx="52" cy="132" r="10" fill="${s.skin}" ${O}/>`;
+    if (stage === 0) front += `<path d="M40 176L58 92" stroke="#8b5a2b" stroke-width="7" stroke-linecap="round"/><circle cx="54" cy="128" r="10" fill="${s.skin}" ${O}/>`;
+    if (stage === 1) front += `<g transform="translate(200 0) scale(-1 1)">${sword}</g>${sword}${handL}${handR}`;
+    if (stage === 2) {
+      front += `<path d="M40 176L58 92" stroke="#8b5a2b" stroke-width="7" stroke-linecap="round"/><path d="M58 94Q40 66 60 40Q74 70 68 98Z" fill="#e5e7eb" ${O}/><path d="M57 92L67 96" stroke="${s.accent}" stroke-width="6" stroke-linecap="round"/><circle cx="54" cy="128" r="10" fill="${s.skin}" ${O}/>`;
+      front += `<path d="M148 150L160 40" stroke="#7c4a1e" stroke-width="6" stroke-linecap="round"/><path d="M160 42L194 56L157 76Z" fill="${s.accent}" ${O}/><text x="167" y="64" font-size="15" font-weight="900" fill="${s.color}">令</text>${handR}`;
+    }
+  }
+  // 額頭寶石（成長期以上，宋江陣娃娃已有眉心紋）
+  if (stage >= 1 && s.id !== 'sjz') front += `<path d="M100 ${top + 6}L107 ${top + 15}L100 ${top + 24}L93 ${top + 15}Z" fill="${stage === 2 ? '#facc15' : s.accent}" stroke="#2d1b69" stroke-width="3"/>`;
+  // 披風金扣
+  if (s.id === 'rice' && stage === 2) front += `<path d="M78 124Q100 136 122 124" fill="none" stroke="#dc2626" stroke-width="6" stroke-linecap="round"/><circle cx="100" cy="131" r="7" fill="${s.accent}" stroke="#2d1b69" stroke-width="3"/>`;
+  // 王冠（黃金蝠王；宋江大將拿大刀和令旗、金穗米寶頂著金稻穗）
+  if (stage === 2 && s.id === 'bat') front += `<path d="M78 ${top - 2}L82 ${top - 28}L92 ${top - 12}L100 ${top - 32}L108 ${top - 12}L118 ${top - 28}L122 ${top - 2}Z" fill="#facc15" ${O}/><circle cx="100" cy="${top - 14}" r="4" fill="#ef4444"/>`;
+  const cls = opt.cls ? ` class="${opt.cls}"` : '';
+  return `<svg viewBox="0 0 200 200"${cls}><g transform="translate(100 178) scale(${sc}) translate(-100 -178)">${back}${mid}${front}</g></svg>`;
+}
+
+
+/* ===== 分數排版：「3又4/7」「19/7」顯示成上下排列的分數（產生器與 GAS 遊戲共用） ===== */
+function fracParts(s) {
+  s = String(s == null ? '' : s)
+    .replace(/(\d+)\s*\\d?frac\s*\{\s*(\d+)\s*\}\s*\{\s*(\d+)\s*\}/g, '$1又$2/$3')
+    .replace(/\\d?frac\s*\{\s*(\d+)\s*\}\s*\{\s*(\d+)\s*\}/g, '$1/$2');
+  const re = /(\d+)\s*又\s*(\d+)\s*\/\s*(\d+)|(\d+)\s*\/\s*(\d+)/g, out = [];
+  let last = 0, m;
+  while ((m = re.exec(s))) {
+    const st = m.index, en = st + m[0].length, pre = s.charAt(st - 1), post = s.charAt(en);
+    // 日期（2024/12/19）、網址、小數、分母為 0 都不轉換
+    if (/[\d\/.A-Za-z]/.test(pre) || /[\d\/A-Za-z]/.test(post) || +(m[3] || m[5]) === 0) continue;
+    if (st > last) out.push({ t: s.slice(last, st) });
+    out.push(m[1] ? { w: m[1], n: m[2], d: m[3] } : { n: m[4], d: m[5] });
+    last = en;
+  }
+  if (last < s.length) out.push({ t: s.slice(last) });
+  return out;
+}
+function hasFrac(s) { return fracParts(s).some(p => p.t == null); }
+function fracEsc(t) { return String(t).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]); }
+/* 網頁顯示用：HTML 上下分數 */
+function fracHTML(s) {
+  return fracParts(s).map(p => p.t != null ? fracEsc(p.t)
+    : `<span class="fr" aria-label="${p.w ? p.w + '又' : ''}${p.d}分之${p.n}">${p.w ? `<span class="fr-w">${p.w}</span>` : ''}<span class="fr-f"><span class="fr-n">${p.n}</span><span class="fr-d">${p.d}</span></span></span>`).join('');
+}
+/* 純文字平台（Kahoot、Quizizz、Google 表單）用：³⁴⁄₇ 這種上標／下標分數 */
+const FR_SUP = '⁰¹²³⁴⁵⁶⁷⁸⁹', FR_SUB = '₀₁₂₃₄₅₆₇₈₉';
+function fracUni(s) {
+  return fracParts(s).map(p => p.t != null ? p.t
+    : (p.w ? p.w : '') + p.n.replace(/\d/g, d => FR_SUP[d]) + '⁄' + p.d.replace(/\d/g, d => FR_SUB[d])).join('');
+}
+/* Word 用：上標⁄下標 */
+function fracWord(s) {
+  return fracParts(s).map(p => p.t != null ? fracEsc(p.t) : `${p.w ? p.w : ''}<sup>${p.n}</sup>⁄<sub>${p.d}</sub>`).join('');
+}
+(function () {
+  if (typeof document === 'undefined' || document.getElementById('fr-css')) return;
+  const st = document.createElement('style'); st.id = 'fr-css';
+  st.textContent = '.fr{display:inline-flex;align-items:center;vertical-align:middle;gap:.1em;margin:0 .12em;line-height:1;white-space:nowrap}'
+    + '.fr-w{font-size:1em}.fr-f{display:inline-flex;flex-direction:column;align-items:stretch;font-size:.78em;text-align:center}'
+    + '.fr-n{padding:0 .22em .1em}.fr-d{padding:.1em .22em 0;border-top:max(1.5px,.09em) solid currentColor}';
+  (document.head || document.documentElement).appendChild(st);
+})();
+
+(function () {
+  const S = [...document.querySelectorAll('.s')], N = S.length, st = document.getElementById('stage');
+  const dg = document.getElementById('dexg'), STG = ['幼年期・一開始', '成長期・答對 1/3', '究極期・答對 2/3'], FULL = { bat: '黃金蝙蝠', sjz: '宋江陣娃娃', rice: '米寶' };
+  if (dg && typeof SPECIES !== 'undefined') dg.innerHTML = SPECIES.map(sp => `<div class="dexrow"><div class="lb">${sp.el} ${FULL[sp.id] || sp.names[0]}<small>${sp.desc}</small></div>${[0, 1, 2].map(k => `${k ? '<div class="ar">➜</div>' : ''}<div class="c"><div class="sv" data-cr="${sp.id}:${k}"></div><div>${sp.names[k]}<small>${STG[k]}</small></div></div>`).join('')}</div>`).join('');
+  document.querySelectorAll('.frx').forEach(el => { try { el.innerHTML = fracHTML(el.textContent); } catch (e) {} });
+  document.querySelectorAll('[data-cr]').forEach(el => { const [id, stg] = el.dataset.cr.split(':'); try { el.innerHTML = creatureSVG(id, +stg); } catch (e) {} });
+  S.forEach((s, i) => { if (!s.classList.contains('dark') && i) s.insertAdjacentHTML('beforeend', '<div class="foot">新嘉小勇士闖關｜教師研習</div>'); s.insertAdjacentHTML('beforeend', `<div class="pg">${i + 1} / ${N}</div>`); });
+  let cur = Math.min(N - 1, Math.max(0, (parseInt(location.hash.slice(1)) || 1) - 1));
+  const fit = () => { const k = Math.min(innerWidth / 1600, innerHeight / 900); st.style.transform = `translate(-50%,-50%) scale(${k})`; };
+  const show = i => { cur = Math.max(0, Math.min(N - 1, i)); S.forEach((s, j) => s.classList.toggle('on', j === cur)); document.getElementById('no').textContent = `${cur + 1} / ${N}`; document.getElementById('prog').style.width = ((cur + 1) / N * 100) + '%'; history.replaceState(null, '', '#' + (cur + 1)); };
+  const ov = document.getElementById('ov');
+  const toggleOv = () => { if (ov.classList.toggle('on')) ov.innerHTML = S.map((s, i) => `<div data-i="${i}" class="${i === cur ? 'cur' : ''}"><small>第 ${i + 1} 頁</small>${s.dataset.t}</div>`).join(''); };
+  ov.onclick = e => { const d = e.target.closest('[data-i]'); if (d) { show(+d.dataset.i); ov.classList.remove('on'); } };
+  const fsToggle = () => { document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen().catch(() => {}); };
+  document.getElementById('pv').onclick = () => show(cur - 1);
+  document.getElementById('nx').onclick = () => show(cur + 1);
+  document.getElementById('ovb').onclick = toggleOv;
+  document.getElementById('fs').onclick = fsToggle;
+  addEventListener('keydown', e => {
+    if (['ArrowRight', 'PageDown', ' ', 'Enter'].includes(e.key)) { e.preventDefault(); show(cur + 1); }
+    else if (['ArrowLeft', 'PageUp', 'Backspace'].includes(e.key)) { e.preventDefault(); show(cur - 1); }
+    else if (e.key === 'Home') show(0); else if (e.key === 'End') show(N - 1);
+    else if (e.key === 'f' || e.key === 'F') fsToggle();
+    else if (e.key === 'o' || e.key === 'O' || e.key === 'Escape') { if (e.key !== 'Escape' || ov.classList.contains('on')) toggleOv(); }
+  });
+  st.addEventListener('click', e => { if (e.target.closest('a,button')) return; const x = e.clientX / innerWidth; show(x < .3 ? cur - 1 : cur + 1); });
+  let tx = null; addEventListener('touchstart', e => tx = e.touches[0].clientX, { passive: true });
+  addEventListener('touchend', e => { if (tx == null) return; const dx = e.changedTouches[0].clientX - tx; if (Math.abs(dx) > 50) show(cur + (dx < 0 ? 1 : -1)); tx = null; });
+  addEventListener('resize', fit); fit(); show(cur);
+})();
+</script>
+</body>
+</html>
