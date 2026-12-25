@@ -92,6 +92,26 @@ table.t td{background:var(--soft);padding:16px 22px}table.t td:first-child{borde
   .s{display:flex!important;position:relative;width:1600px;height:900px;page-break-after:always;animation:none}
   @page{size:1600px 900px;margin:0}
 }
+
+/* 阿杰老師 */
+.ajie{position:absolute;display:flex;align-items:flex-end;gap:26px;pointer-events:none;z-index:2}
+.ajie.top{flex-direction:column;align-items:center;gap:20px}
+.ajie img{display:block;width:auto;transform-origin:50% 100%;}
+.ajie p{position:relative;background:#fff;color:#3B1466;border:4px solid #7A2FB5;border-radius:24px;padding:12px 26px;font-size:32px;font-weight:700;line-height:1.35;white-space:nowrap;}
+.ajie.left p{align-self:center}
+.ajie p::after{content:"";position:absolute;width:20px;height:20px;background:#fff;border:solid #7A2FB5;border-width:0 4px 4px 0}
+.ajie.left p::after{right:-13px;top:50%;margin-top:-12px;transform:rotate(-45deg)}
+.ajie.top p::after{left:50%;margin-left:-12px;bottom:-13px;transform:rotate(45deg)}
+.ajie.top p{text-align:center}
+@keyframes ajie-pop{from{opacity:0;transform:translateY(60px) scale(.75)}}
+@keyframes ajie-say{from{opacity:0;transform:scale(.85)}}
+
+
+.s.on .ajie img{animation:ajie-pop .55s cubic-bezier(.25,1.5,.45,1) .35s both}
+.s.on .ajie p{animation:ajie-say .3s ease .75s both}
+.ajie p{margin:0;line-height:1.35;max-width:none;color:#3B1466}
+@media (prefers-reduced-motion:reduce){.ajie img,.ajie p{animation:none!important}}
+.trio{flex-wrap:wrap;width:380px;gap:4px 12px}.trio .sv{width:176px!important;height:176px!important}.trio .cr:nth-child(2){order:-1;flex:0 0 100%}.crs .sv svg{overflow:visible}
 </style>
 </head>
 <body>
@@ -103,7 +123,7 @@ table.t td{background:var(--soft);padding:16px 22px}table.t td:first-child{borde
   <div class="kick">教師研習｜課堂互動遊戲</div>
   <h1>新嘉小勇士闖關<br><span style="font-size:60px">× Kahoot 試題匯入產生器</span></h1>
   <p class="lead" style="margin-top:28px">幾分鐘出好題目，上課玩闖關遊戲<br>學生用平板搶答，答對越多夥伴當場進化</p>
-  <div class="crs" style="position:absolute;right:80px;bottom:110px;gap:6px">
+  <div class="ajie top" style="right:64px;bottom:84px"><p>我是阿杰老師！</p><img src="img/hi.webp" alt="阿杰老師" style="height:610px"></div><div class="crs" style="position:absolute;right:476px;bottom:92px;gap:6px">
     <div class="cr"><div class="sv" data-cr="bat:2" style="width:200px;height:200px"></div></div>
     <div class="cr"><div class="sv" data-cr="sjz:1"></div></div>
     <div class="cr"><div class="sv" data-cr="rice:1" style="width:150px;height:150px"></div></div>
@@ -228,7 +248,7 @@ table.t td{background:var(--soft);padding:16px 22px}table.t td:first-child{borde
       <div style="margin-top:16px;opacity:.75;font-size:22px">大廳畫面：學生加入後，按「開始冒險 ▶」</div>
     </div>
   </div>
-</section>
+<div class="ajie left" style="right:130px;bottom:58px"><p>先開好網址，再等學生加入！</p><img src="img/tip.webp" alt="阿杰老師" style="height:236px"></div></section>
 
 <!-- 10 個人闖關 -->
 <section class="s" data-t="個人闖關">
@@ -288,7 +308,7 @@ table.t td{background:var(--soft);padding:16px 22px}table.t td:first-child{borde
     <div class="step"><div class="num">4</div><div><h3>點 A1 儲存格，貼上（Ctrl＋V／⌘＋V）</h3></div></div>
     <div class="step"><div class="num">5</div><div><h3>重新整理遊戲網頁，「🗂️ 選擇題庫」就會出現新關卡</h3></div></div>
   </div>
-</section>
+<div class="ajie top" style="right:120px;bottom:-30px"><p>跟著做，<br>五步就完成！</p><img src="img/do.webp" alt="阿杰老師" style="height:590px"></div></section>
 
 <!-- 15 分享給老師：管理者 -->
 <section class="s" data-t="分享給老師（管理者）">
@@ -319,7 +339,7 @@ table.t td{background:var(--soft);padding:16px 22px}table.t td:first-child{borde
     <div class="step"><div class="num">3</div><div><h3>Apps Script「部署 → 新增部署作業 → 網頁應用程式」</h3><p>執行身分「我」、存取權「所有人」→ 部署 → 授權（進階 → 前往 → 允許）</p></div></div>
     <div class="step"><div class="num">4</div><div><h3>複製網頁應用程式網址，加入書籤</h3><p>這就是你自己的遊戲網址；之後新增題目只要改自己的試算表</p></div></div>
   </div>
-</section>
+<div class="ajie top" style="right:96px;bottom:86px"><p>第一次做，<br>大約 5 分鐘！</p><img src="img/point.webp" alt="阿杰老師" style="height:455px"></div></section>
 
 <!-- 17 成績分析 -->
 <section class="s" data-t="成績與分析">
@@ -341,7 +361,7 @@ table.t td{background:var(--soft);padding:16px 22px}table.t td:first-child{borde
     <a class='dl' download='Kahoot試題匯入產生器.html' href='generator.html'>⬇️ 下載試題匯入產生器</a>
     <p>下載後存在電腦裡，用 Chrome 打開就能出題，不用安裝<br>也可以先 <a class='lk' href='generator.html' target='_blank'>🔗 直接線上使用</a></p>
   </div>
-  <div class="crs" style="position:absolute;right:80px;bottom:100px">
+  <div class="ajie top" style="right:56px;bottom:84px"><p>老師們，<br>換你們試試看！</p><img src="img/yay.webp" alt="阿杰老師" style="height:600px"></div><div class="crs trio" style="position:absolute;right:392px;bottom:92px">
     <div class="cr"><div class="sv" data-cr="bat:2" style="width:190px;height:190px"></div></div>
     <div class="cr"><div class="sv" data-cr="sjz:2" style="width:210px;height:210px"></div></div>
     <div class="cr"><div class="sv" data-cr="rice:2" style="width:190px;height:190px"></div></div>
