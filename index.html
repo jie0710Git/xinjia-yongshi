@@ -113,264 +113,268 @@ table.t td{background:var(--soft);padding:16px 22px}table.t td:first-child{borde
 @media (prefers-reduced-motion:reduce){.ajie img,.ajie p{animation:none!important}}
 .trio{flex-wrap:wrap;width:380px;gap:4px 12px}.trio .sv{width:176px!important;height:176px!important}.trio .cr:nth-child(2){order:-1;flex:0 0 100%}.crs .sv svg{overflow:visible}
 </style>
+<style>:is(#edbar,#edfmt,#edfr,#ednote,#edbd,#edpw,#edmsg,#bar,#note,#ikspot,#iklens)[hidden],:is(#edbar,#edfmt,#edfr,#ednote,#edbd,#edpw,#edmsg,#bar,#note,#ikspot,#iklens) [hidden]{display:none!important}.tb{position:absolute;z-index:3;font-size:36px;line-height:1.4;font-weight:700;overflow-wrap:anywhere}#edfmt b,#edbar b{color:inherit}#edbd h2,#edpw h2,#edout h2{color:inherit;line-height:1.4}#edbd p,#edpw p{font-size:16px;line-height:1.5;margin:0}#edbd textarea{line-height:1.4}:root{--barbg:#1a0b3b}#view{position:fixed;inset:0 0 54px;overflow:hidden}#stage{left:0;top:0;transform-origin:0 0}
+#bar{position:fixed;inset:auto 0 0;transform:none;height:54px;display:flex;align-items:center;gap:10px;padding:0 14px;color:#fff;font-size:16px;opacity:1;background:var(--barbg);border:0;z-index:9;box-sizing:border-box}
+#bar button{font:inherit;font-size:16px;font-weight:700;color:#fff;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);border-radius:8px;min-width:44px;height:40px;padding:0 14px;cursor:pointer;white-space:nowrap}#bar #no{min-width:70px;text-align:center;font-weight:900}body.ink #prog{display:block}#edbd .t #stage{position:relative}
+@media print{#bar{display:none!important}#view{position:static}#stage{left:auto;top:auto}}</style>
 </head>
 <body>
 <div id="prog"></div>
-<div id="stage">
+<div id="view"><div id="stage">
 
 <!-- 1 封面 -->
-<section class="s dark" data-t="封面">
-  <div class="kick">教師研習｜課堂互動遊戲</div>
-  <h1>新嘉小勇士闖關<br><span style="font-size:60px">× Kahoot 試題匯入產生器</span></h1>
-  <p class="lead" style="margin-top:28px">幾分鐘出好題目，上課玩闖關遊戲<br>學生用平板搶答，答對越多夥伴當場進化</p>
-  <div class="ajie top" style="right:64px;bottom:84px"><p>我是阿杰老師！</p><img src="img/hi.webp" alt="阿杰老師" style="height:610px"></div><div class="crs" style="position:absolute;right:476px;bottom:92px;gap:6px">
+<section data-id="p01" class="s dark" data-t="封面">
+  <div class="kick" data-e="p01.0">教師研習｜課堂互動遊戲</div>
+  <h1 data-b="p01.b0"><x-t data-e="p01.1">新嘉小勇士闖關</x-t><br><span style="font-size:60px" data-e="p01.2">× Kahoot 試題匯入產生器</span></h1>
+  <p class="lead" style="margin-top:28px" data-b="p01.b1" data-e="p01.3">幾分鐘出好題目，上課玩闖關遊戲<br>學生用平板搶答，答對越多夥伴當場進化</p>
+  <div class="ajie top" style="right:64px;bottom:84px" data-b="p01.m0" data-m><p data-e="p01.4">我是阿杰老師！</p><img src="img/hi.webp" alt="阿杰老師" style="height:610px"></div><div class="crs" style="position:absolute;right:476px;bottom:92px;gap:6px">
     <div class="cr"><div class="sv" data-cr="bat:2" style="width:200px;height:200px"></div></div>
     <div class="cr"><div class="sv" data-cr="sjz:1"></div></div>
     <div class="cr"><div class="sv" data-cr="rice:1" style="width:150px;height:150px"></div></div>
   </div>
-  <div class="foot" style="opacity:.8">王朝杰主任製作</div>
+  <div class="foot" style="opacity:.8" data-e="p01.5">王朝杰主任製作</div>
 </section>
 
 <!-- 2 今天的內容 -->
-<section class="s" data-t="今天的內容">
-  <div class="kick">AGENDA</div>
-  <h2>今天會學到</h2>
+<section data-id="p02" class="s" data-t="今天的內容">
+  <div class="kick" data-e="p02.0">AGENDA</div>
+  <h2 data-b="p02.b0" data-e="p02.1">今天會學到</h2>
   <div class="grid g2">
-    <div class="card c1"><div class="ic">✍️</div><h3>1. 用產生器出題</h3><p>文字、考卷、拍照、AI 依課本出題，一鍵檢查答案</p></div>
-    <div class="card c2"><div class="ic">📤</div><h3>2. 輸出題目</h3><p>Kahoot 匯入檔、闖關遊戲、Word 紙本考卷</p></div>
-    <div class="card c3"><div class="ic">🎮</div><h3>3. 帶學生玩遊戲</h3><p>個人闖關、夥伴進化、成績分析</p></div>
-    <div class="card c4"><div class="ic">👩‍🏫</div><h3>4. 管理與分享</h3><p>新增關卡不用重新部署、分享範本讓老師建立自己的遊戲</p></div>
+    <div class="card c1" data-b="p02.b1"><div class="ic" data-e="p02.2">✍️</div><h3 data-e="p02.3">1. 用產生器出題</h3><p data-b="p02.b2" data-e="p02.4">文字、考卷、拍照、AI 依課本出題，一鍵檢查答案</p></div>
+    <div class="card c2" data-b="p02.b3"><div class="ic" data-e="p02.5">📤</div><h3 data-e="p02.6">2. 輸出題目</h3><p data-b="p02.b4" data-e="p02.7">Kahoot 匯入檔、闖關遊戲、Word 紙本考卷</p></div>
+    <div class="card c3" data-b="p02.b5"><div class="ic" data-e="p02.8">🎮</div><h3 data-e="p02.9">3. 帶學生玩遊戲</h3><p data-b="p02.b6" data-e="p02.10">個人闖關、夥伴進化、成績分析</p></div>
+    <div class="card c4" data-b="p02.b7"><div class="ic" data-e="p02.11">👩‍🏫</div><h3 data-e="p02.12">4. 管理與分享</h3><p data-b="p02.b8" data-e="p02.13">新增關卡不用重新部署、分享範本讓老師建立自己的遊戲</p></div>
   </div>
 </section>
 
 <!-- 3 整體流程 -->
-<section class="s" data-t="整體流程">
-  <div class="kick">BIG PICTURE</div>
-  <h2>整套工具怎麼串起來</h2>
+<section data-id="p03" class="s" data-t="整體流程">
+  <div class="kick" data-e="p03.0">BIG PICTURE</div>
+  <h2 data-b="p03.b0" data-e="p03.1">整套工具怎麼串起來</h2>
   <div class="flow">
-    <div class="box" style="background:var(--red)"><div class="ic">📄</div><h3>準備題目</h3><p>貼文字・上傳考卷<br>拍照・AI 出題</p></div>
-    <div class="ar">➜</div>
-    <div class="box" style="background:var(--blue)"><div class="ic">🔍</div><h3>檢查題目</h3><p>確認每題都有<br>正確答案</p></div>
-    <div class="ar">➜</div>
-    <div class="box" style="background:var(--yel)"><div class="ic">📤</div><h3>選擇輸出</h3><p>Kahoot・闖關遊戲<br>Word・Google 表單</p></div>
-    <div class="ar">➜</div>
-    <div class="box" style="background:var(--grn)"><div class="ic">🏆</div><h3>上課＆分析</h3><p>學生平板搶答<br>自動記錄答錯率</p></div>
+    <div class="box" style="background:var(--red)" data-b="p03.b1"><div class="ic" data-e="p03.2">📄</div><h3 data-e="p03.3">準備題目</h3><p data-b="p03.b2" data-e="p03.4">貼文字・上傳考卷<br>拍照・AI 出題</p></div>
+    <div class="ar" data-e="p03.5">➜</div>
+    <div class="box" style="background:var(--blue)" data-b="p03.b3"><div class="ic" data-e="p03.6">🔍</div><h3 data-e="p03.7">檢查題目</h3><p data-b="p03.b4" data-e="p03.8">確認每題都有<br>正確答案</p></div>
+    <div class="ar" data-e="p03.9">➜</div>
+    <div class="box" style="background:var(--yel)" data-b="p03.b5"><div class="ic" data-e="p03.10">📤</div><h3 data-e="p03.11">選擇輸出</h3><p data-b="p03.b6" data-e="p03.12">Kahoot・闖關遊戲<br>Word・Google 表單</p></div>
+    <div class="ar" data-e="p03.13">➜</div>
+    <div class="box" style="background:var(--grn)" data-b="p03.b7"><div class="ic" data-e="p03.14">🏆</div><h3 data-e="p03.15">上課＆分析</h3><p data-b="p03.b8" data-e="p03.16">學生平板搶答<br>自動記錄答錯率</p></div>
   </div>
-  <div class="tip">💡 產生器是一個 <b>HTML 檔</b>，用電腦瀏覽器打開就能用，不用安裝；題目只存在自己的電腦。　<a class='lk' href='generator.html' target='_blank'>🔗 打開產生器</a></div>
+  <div class="tip" data-b="p03.b9"><x-t data-e="p03.17">💡 產生器是一個 <b>HTML 檔</b>，用電腦瀏覽器打開就能用，不用安裝；題目只存在自己的電腦。</x-t>　<a class='lk' href='generator.html' target='_blank' data-e="p03.18">🔗 打開產生器</a></div>
 </section>
 
 <!-- 4 輸入方式 -->
-<section class="s" data-t="產生器：四種輸入">
-  <div class="kick">STEP 1　準備題目</div>
-  <h2>四種方式把題目放進來</h2>
+<section data-id="p04" class="s" data-t="產生器：四種輸入">
+  <div class="kick" data-e="p04.0">STEP 1　準備題目</div>
+  <h2 data-b="p04.b0" data-e="p04.1">四種方式把題目放進來</h2>
   <div class="grid g4">
-    <div class="card c1"><div class="ic">✍️</div><h3>文字輸入</h3><p>直接貼上考卷文字，自動辨識題號、選項與答案</p><p><a class='lk' href='generator.html#text' target='_blank'>🔗 試試看</a></p></div>
-    <div class="card c2"><div class="ic">📁</div><h3>上傳檔案</h3><p>PDF、Word、圖片考卷，系統自動讀出文字再拆成題目</p><p><a class='lk' href='generator.html#file' target='_blank'>🔗 試試看</a></p></div>
-    <div class="card c3"><div class="ic">📷</div><h3>拍照辨識</h3><p>用電腦或平板鏡頭拍紙本考卷，立即轉成題目</p><p><a class='lk' href='generator.html#cam' target='_blank'>🔗 試試看</a></p></div>
-    <div class="card c4"><div class="ic">🤖</div><h3>AI 出題</h3><p>選年級、版本、科目與範圍，AI 自動上網找出版社資料出題</p><p><a class='lk' href='generator.html#ai' target='_blank'>🔗 試試看</a></p></div>
+    <div class="card c1" data-b="p04.b1"><div class="ic" data-e="p04.2">✍️</div><h3 data-e="p04.3">文字輸入</h3><p data-b="p04.b2" data-e="p04.4">直接貼上考卷文字，自動辨識題號、選項與答案</p><p data-b="p04.b3"><a class='lk' href='generator.html#text' target='_blank' data-e="p04.5">🔗 試試看</a></p></div>
+    <div class="card c2" data-b="p04.b4"><div class="ic" data-e="p04.6">📁</div><h3 data-e="p04.7">上傳檔案</h3><p data-b="p04.b5" data-e="p04.8">PDF、Word、圖片考卷，系統自動讀出文字再拆成題目</p><p data-b="p04.b6"><a class='lk' href='generator.html#file' target='_blank' data-e="p04.9">🔗 試試看</a></p></div>
+    <div class="card c3" data-b="p04.b7"><div class="ic" data-e="p04.10">📷</div><h3 data-e="p04.11">拍照辨識</h3><p data-b="p04.b8" data-e="p04.12">用電腦或平板鏡頭拍紙本考卷，立即轉成題目</p><p data-b="p04.b9"><a class='lk' href='generator.html#cam' target='_blank' data-e="p04.13">🔗 試試看</a></p></div>
+    <div class="card c4" data-b="p04.b10"><div class="ic" data-e="p04.14">🤖</div><h3 data-e="p04.15">AI 出題</h3><p data-b="p04.b11" data-e="p04.16">選年級、版本、科目與範圍，AI 自動上網找出版社資料出題</p><p data-b="p04.b12"><a class='lk' href='generator.html#ai' target='_blank' data-e="p04.17">🔗 試試看</a></p></div>
   </div>
-  <div class="tip">💡 最快上手：先用「✍️ 文字輸入」貼一份舊考卷試試看。</div>
+  <div class="tip" data-b="p04.b13" data-e="p04.18">💡 最快上手：先用「✍️ 文字輸入」貼一份舊考卷試試看。</div>
 </section>
 
 <!-- 5 AI 出題與教材 -->
-<section class="s" data-t="AI 依教材出題">
-  <div class="kick">STEP 1　進階</div>
-  <h2>上傳課本，AI 依單元出題</h2>
+<section data-id="p05" class="s" data-t="AI 依教材出題">
+  <div class="kick" data-e="p05.0">STEP 1　進階</div>
+  <h2 data-b="p05.b0" data-e="p05.1">上傳課本，AI 依單元出題</h2>
   <div class="grid g2" style="grid-template-columns:1.15fr 1fr">
     <div class="steps">
-      <div class="step"><div class="num">1</div><div><h3>設定 Gemini 金鑰（一次就好）</h3><p>右上角「⚙️ 設定」貼上免費金鑰，金鑰只存在你的瀏覽器</p></div></div>
-      <div class="step"><div class="num">2</div><div><h3>上傳課本，或勾「🌐 上網搜尋」</h3><p>有教材就依教材出題；沒教材時，只選年級、版本、科目、範圍，AI 自動上網找該版本的單元重點</p></div></div>
-      <div class="step"><div class="num">3</div><div><h3>勾選單元與題型</h3><p>單元、題型都可以複選，數學最多到第十單元</p></div></div>
-      <div class="step"><div class="num">4</div><div><h3>按「產生題目」</h3><p>只用你勾選單元的內容出題　<a class='lk' href='generator.html#ai' target='_blank'>🔗 打開 AI 出題</a></p></div></div>
+      <div class="step" data-b="p05.b1"><div class="num" data-e="p05.2">1</div><div><h3 data-e="p05.3">設定 Gemini 金鑰（一次就好）</h3><p data-b="p05.b2" data-e="p05.4">右上角「⚙️ 設定」貼上免費金鑰，金鑰只存在你的瀏覽器</p></div></div>
+      <div class="step" data-b="p05.b3"><div class="num" data-e="p05.5">2</div><div><h3 data-e="p05.6">上傳課本，或勾「🌐 上網搜尋」</h3><p data-b="p05.b4" data-e="p05.7">有教材就依教材出題；沒教材時，只選年級、版本、科目、範圍，AI 自動上網找該版本的單元重點</p></div></div>
+      <div class="step" data-b="p05.b5"><div class="num" data-e="p05.8">3</div><div><h3 data-e="p05.9">勾選單元與題型</h3><p data-b="p05.b6" data-e="p05.10">單元、題型都可以複選，數學最多到第十單元</p></div></div>
+      <div class="step" data-b="p05.b7"><div class="num" data-e="p05.11">4</div><div><h3 data-e="p05.12">按「產生題目」</h3><p data-b="p05.b8"><x-t data-e="p05.13">只用你勾選單元的內容出題</x-t>　<a class='lk' href='generator.html#ai' target='_blank' data-e="p05.14">🔗 打開 AI 出題</a></p></div></div>
     </div>
-    <div class="card c2" style="justify-content:center">
-      <div class="ic">🧠</div><h3>小提醒</h3>
-      <p>・AI 出的題目<b>一定要人工檢查</b>再使用</p>
-      <p>・上網搜尋時，AI 會<b>自己重新編題</b>，不照抄網路試題，並列出參考來源</p>
-      <p>・模型會自動挑選最新可用的版本，停用時自動換一個</p>
-      <p>・錯誤訊息都會用中文說明原因與解法</p>
+    <div class="card c2" style="justify-content:center" data-b="p05.b9">
+      <div class="ic" data-e="p05.15">🧠</div><h3 data-e="p05.16">小提醒</h3>
+      <p data-b="p05.b10" data-e="p05.17">・AI 出的題目<b>一定要人工檢查</b>再使用</p>
+      <p data-b="p05.b11" data-e="p05.18">・上網搜尋時，AI 會<b>自己重新編題</b>，不照抄網路試題，並列出參考來源</p>
+      <p data-b="p05.b12" data-e="p05.19">・模型會自動挑選最新可用的版本，停用時自動換一個</p>
+      <p data-b="p05.b13" data-e="p05.20">・錯誤訊息都會用中文說明原因與解法</p>
     </div>
   </div>
 </section>
 
 <!-- 6 檢查題目 -->
-<section class="s" data-t="檢查與編輯題目">
-  <div class="kick">STEP 2　檢查題目</div>
-  <h2>出題後，務必看一眼「檢查與編輯」</h2>
+<section data-id="p06" class="s" data-t="檢查與編輯題目">
+  <div class="kick" data-e="p06.0">STEP 2　檢查題目</div>
+  <h2 data-b="p06.b0" data-e="p06.1">出題後，務必看一眼「檢查與編輯」</h2>
   <div class="grid g3">
-    <div class="card c4"><div class="ic">✅</div><h3>全部正確</h3><p>每題都有題目、至少 2 個選項、有正確答案，才能順利輸出</p></div>
-    <div class="card c1"><div class="ic">⚠️</div><h3>自動提醒</h3><p>沒選正解、正解指向空白選項會標出來；題目超過 120 字、選項超過 75 字（Kahoot 上限）也會提醒</p></div>
-    <div class="card c3"><h3>分數自動排版</h3><div class="frdemo"><div><span class="raw">輸入 4/7</span><span class="ar2">➜</span><span class="frx">4/7</span></div><div><span class="raw">輸入 3又4/7</span><span class="ar2">➜</span><span class="frx">3又4/7</span></div></div><p>遊戲、Word 考卷、Kahoot 都會正確顯示</p></div>
+    <div class="card c4" data-b="p06.b1"><div class="ic" data-e="p06.2">✅</div><h3 data-e="p06.3">全部正確</h3><p data-b="p06.b2" data-e="p06.4">每題都有題目、至少 2 個選項、有正確答案，才能順利輸出</p></div>
+    <div class="card c1" data-b="p06.b3"><div class="ic" data-e="p06.5">⚠️</div><h3 data-e="p06.6">自動提醒</h3><p data-b="p06.b4" data-e="p06.7">沒選正解、正解指向空白選項會標出來；題目超過 120 字、選項超過 75 字（Kahoot 上限）也會提醒</p></div>
+    <div class="card c3" data-b="p06.b5"><h3 data-e="p06.8">分數自動排版</h3><div class="frdemo"><div><span class="raw" data-e="p06.9">輸入 4/7</span><span class="ar2" data-e="p06.10">➜</span><span class="frx">4/7</span></div><div><span class="raw" data-e="p06.12">輸入 3又4/7</span><span class="ar2" data-e="p06.13">➜</span><span class="frx">3又4/7</span></div></div><p data-b="p06.b6" data-e="p06.15">遊戲、Word 考卷、Kahoot 都會正確顯示</p></div>
   </div>
-  <div class="tip">💡 每題可以改題型、插圖類型與解析（作答一律 20 秒）；解析會在公布答案時顯示給全班看。　<a class='lk' href='generator.html#edit' target='_blank'>🔗 看檢查與編輯</a></div>
+  <div class="tip" data-b="p06.b7"><x-t data-e="p06.16">💡 每題可以改題型、插圖類型與解析（作答一律 20 秒）；解析會在公布答案時顯示給全班看。</x-t>　<a class='lk' href='generator.html#edit' target='_blank' data-e="p06.17">🔗 看檢查與編輯</a></div>
 </section>
 
 <!-- 7 輸出 -->
-<section class="s" data-t="輸出方式">
-  <div class="kick">STEP 3　選擇輸出</div>
-  <h2>同一份題目，多種用法　<span style="font-size:30px;vertical-align:middle"><a class='lk' href='generator.html#output' target='_blank'>🔗 打開輸出區</a></span></h2>
-  <table class="t">
-    <tr><td>🟣 Kahoot 匯入檔</td><td>下載 .xlsx → Kahoot 建立測驗 →「匯入試算表」</td></tr>
-    <tr><td>🎮 闖關遊戲</td><td>按「📋 複製題庫」→ 貼到遊戲試算表新分頁，就多一組關卡</td></tr>
-    <tr><td>👀 預覽遊戲畫面</td><td>不用部署，先在電腦上看題目在遊戲裡的樣子</td></tr>
-    <tr><td>📄 Word 紙本考卷</td><td>一鍵產生可列印的考卷，分數也會正確排版</td></tr>
-    <tr><td>💾 題目備份</td><td>JSON 備份，下次可以再載入修改</td></tr>
+<section data-id="p07" class="s" data-t="輸出方式">
+  <div class="kick" data-e="p07.0">STEP 3　選擇輸出</div>
+  <h2 data-b="p07.b0"><x-t data-e="p07.1">同一份題目，多種用法</x-t>　<span style="font-size:30px;vertical-align:middle"><a class='lk' href='generator.html#output' target='_blank' data-e="p07.2">🔗 打開輸出區</a></span></h2>
+  <table class="t" data-b="p07.b1">
+    <tr><td data-e="p07.3">🟣 Kahoot 匯入檔</td><td data-e="p07.4">下載 .xlsx → Kahoot 建立測驗 →「匯入試算表」</td></tr>
+    <tr><td data-e="p07.5">🎮 闖關遊戲</td><td data-e="p07.6">按「📋 複製題庫」→ 貼到遊戲試算表新分頁，就多一組關卡</td></tr>
+    <tr><td data-e="p07.7">👀 預覽遊戲畫面</td><td data-e="p07.8">不用部署，先在電腦上看題目在遊戲裡的樣子</td></tr>
+    <tr><td data-e="p07.9">📄 Word 紙本考卷</td><td data-e="p07.10">一鍵產生可列印的考卷，分數也會正確排版</td></tr>
+    <tr><td data-e="p07.11">💾 題目備份</td><td data-e="p07.12">JSON 備份，下次可以再載入修改</td></tr>
   </table>
 </section>
 
 <!-- 8 分隔：遊戲 -->
-<section class="s dark" data-t="遊戲介紹">
-  <div class="kick">PART 2</div>
-  <h1>新嘉小勇士闖關</h1>
-  <p class="lead" style="margin-top:20px">Kahoot 風格的闖關課堂遊戲（新嘉國小版）<br>大螢幕主持、學生用平板作答</p>
+<section data-id="p08" class="s dark" data-t="遊戲介紹">
+  <div class="kick" data-e="p08.0">PART 2</div>
+  <h1 data-b="p08.b0" data-e="p08.1">新嘉小勇士闖關</h1>
+  <p class="lead" style="margin-top:20px" data-b="p08.b1" data-e="p08.2">Kahoot 風格的闖關課堂遊戲（新嘉國小版）<br>大螢幕主持、學生用平板作答</p>
   <div class="crs" style="margin-top:auto">
-    <div class="cr"><div class="sv" data-cr="bat:1"></div>黃金蝙蝠</div>
-    <div class="cr"><div class="sv" data-cr="sjz:1"></div>宋江陣娃娃</div>
-    <div class="cr"><div class="sv" data-cr="rice:1"></div>米寶</div>
+    <div class="cr"><div class="sv" data-cr="bat:1"></div><x-t data-e="p08.3">黃金蝙蝠</x-t></div>
+    <div class="cr"><div class="sv" data-cr="sjz:1"></div><x-t data-e="p08.4">宋江陣娃娃</x-t></div>
+    <div class="cr"><div class="sv" data-cr="rice:1"></div><x-t data-e="p08.5">米寶</x-t></div>
   </div>
 </section>
 
 <!-- 9 開始上課 -->
-<section class="s" data-t="開始上課">
-  <div class="kick">上課前 1 分鐘</div>
-  <h2>老師端：打開遊戲網址</h2>
+<section data-id="p09" class="s" data-t="開始上課">
+  <div class="kick" data-e="p09.0">上課前 1 分鐘</div>
+  <h2 data-b="p09.b0" data-e="p09.1">老師端：打開遊戲網址</h2>
   <div class="grid g2" style="grid-template-columns:1.1fr 1fr">
     <div class="steps">
-      <div class="step"><div class="num">1</div><div><h3>電腦接上大螢幕，開啟遊戲網址</h3><p>建議用 Chrome，按右上角 ⛶ 進入全螢幕</p></div></div>
-      <div class="step"><div class="num">2</div><div><h3>用自己的遊戲網址</h3><p>每位老師有自己的網址，建議加入書籤</p></div></div>
-      <div class="step"><div class="num">3</div><div><h3>選擇題庫，按「開始闖關」</h3><p>可勾選題目隨機、選項隨機</p></div></div>
-      <div class="step"><div class="num">4</div><div><h3>點一下畫面開啟音樂</h3><p>瀏覽器規定點擊後才能播放聲音</p></div></div>
+      <div class="step" data-b="p09.b1"><div class="num" data-e="p09.2">1</div><div><h3 data-e="p09.3">電腦接上大螢幕，開啟遊戲網址</h3><p data-b="p09.b2" data-e="p09.4">建議用 Chrome，按右上角 ⛶ 進入全螢幕</p></div></div>
+      <div class="step" data-b="p09.b3"><div class="num" data-e="p09.5">2</div><div><h3 data-e="p09.6">用自己的遊戲網址</h3><p data-b="p09.b4" data-e="p09.7">每位老師有自己的網址，建議加入書籤</p></div></div>
+      <div class="step" data-b="p09.b5"><div class="num" data-e="p09.8">3</div><div><h3 data-e="p09.9">選擇題庫，按「開始闖關」</h3><p data-b="p09.b6" data-e="p09.10">可勾選題目隨機、選項隨機</p></div></div>
+      <div class="step" data-b="p09.b7"><div class="num" data-e="p09.11">4</div><div><h3 data-e="p09.12">點一下畫面開啟音樂</h3><p data-b="p09.b8" data-e="p09.13">瀏覽器規定點擊後才能播放聲音</p></div></div>
     </div>
-    <div class="mock" style="align-self:center;text-align:center">
+    <div class="mock" style="align-self:center;text-align:center" data-b="p09.b9">
       <div class="bar"><i></i><i></i><i></i></div>
-      <div style="font-size:26px;font-weight:900;margin-bottom:12px">📱 平板掃描 QR Code 或開啟網址，輸入 PIN</div>
-      <div class="code" style="font-size:72px">341188</div>
-      <div style="margin-top:16px;opacity:.75;font-size:22px">大廳畫面：學生加入後，按「開始冒險 ▶」</div>
+      <div style="font-size:26px;font-weight:900;margin-bottom:12px" data-e="p09.14">📱 平板掃描 QR Code 或開啟網址，輸入 PIN</div>
+      <div class="code" style="font-size:72px" data-e="p09.15">341188</div>
+      <div style="margin-top:16px;opacity:.75;font-size:22px" data-e="p09.16">大廳畫面：學生加入後，按「開始冒險 ▶」</div>
     </div>
   </div>
-<div class="ajie left" style="right:130px;bottom:58px"><p>先開好網址，再等學生加入！</p><img src="img/tip.webp" alt="阿杰老師" style="height:236px"></div></section>
+<div class="ajie left" style="right:130px;bottom:58px" data-b="p09.m0" data-m><p data-e="p09.17">先開好網址，再等學生加入！</p><img src="img/tip.webp" alt="阿杰老師" style="height:236px"></div></section>
 
 <!-- 10 個人闖關 -->
-<section class="s" data-t="個人闖關">
-  <div class="kick">GAME MODE</div>
-  <h2>只有一種模式：個人闖關</h2>
+<section data-id="p10" class="s" data-t="個人闖關">
+  <div class="kick" data-e="p10.0">GAME MODE</div>
+  <h2 data-b="p10.b0" data-e="p10.1">只有一種模式：個人闖關</h2>
   <div class="grid g2">
-    <div class="card c1"><div class="ic">🏁</div><h3>個人闖關</h3><p>學生用平板加入、挑選夥伴。答對就跳上下一座浮島，看誰最先抵達終點！</p><p><span class="tag">個人賽</span> <span class="tag" style="background:var(--blue)">需平板</span></p></div>
-    <div class="card c3"><div class="ic">🧸</div><h3>簡單好上手</h3><p>只有 2D 畫面，舊電腦、舊平板也跑得順。</p></div>
+    <div class="card c1" data-b="p10.b1"><div class="ic" data-e="p10.2">🏁</div><h3 data-e="p10.3">個人闖關</h3><p data-b="p10.b2" data-e="p10.4">學生用平板加入、挑選夥伴。答對就跳上下一座浮島，看誰最先抵達終點！</p><p data-b="p10.b3"><span class="tag" data-e="p10.5">個人賽</span> <span class="tag" style="background:var(--blue)" data-e="p10.6">需平板</span></p></div>
+    <div class="card c3" data-b="p10.b4"><div class="ic" data-e="p10.7">🧸</div><h3 data-e="p10.8">簡單好上手</h3><p data-b="p10.b5" data-e="p10.9">只有 2D 畫面，舊電腦、舊平板也跑得順。</p></div>
   </div>
 </section>
 
 <!-- 11 學生加入 -->
-<section class="s" data-t="學生加入">
-  <div class="kick">學生端</div>
-  <h2>學生 3 步驟加入</h2>
+<section data-id="p11" class="s" data-t="學生加入">
+  <div class="kick" data-e="p11.0">學生端</div>
+  <h2 data-b="p11.b0" data-e="p11.1">學生 3 步驟加入</h2>
   <div class="flow">
-    <div class="box" style="background:var(--blue)"><div class="ic">📱</div><h3>掃 QR Code</h3><p>或開網址輸入<br>大螢幕上的 6 位數 PIN</p></div>
-    <div class="ar">➜</div>
-    <div class="box" style="background:var(--pur)"><div class="ic">🙋</div><h3>輸入暱稱</h3><p>例如座號＋名字<br>每場重新開始</p></div>
-    <div class="ar">➜</div>
-    <div class="box" style="background:var(--grn)"><div class="ic">🦇</div><h3>選夥伴</h3><p>黃金蝙蝠、宋江陣娃娃、米寶<br>三選一</p></div>
+    <div class="box" style="background:var(--blue)" data-b="p11.b1"><div class="ic" data-e="p11.2">📱</div><h3 data-e="p11.3">掃 QR Code</h3><p data-b="p11.b2" data-e="p11.4">或開網址輸入<br>大螢幕上的 6 位數 PIN</p></div>
+    <div class="ar" data-e="p11.5">➜</div>
+    <div class="box" style="background:var(--pur)" data-b="p11.b3"><div class="ic" data-e="p11.6">🙋</div><h3 data-e="p11.7">輸入暱稱</h3><p data-b="p11.b4" data-e="p11.8">例如座號＋名字<br>每場重新開始</p></div>
+    <div class="ar" data-e="p11.9">➜</div>
+    <div class="box" style="background:var(--grn)" data-b="p11.b5"><div class="ic" data-e="p11.10">🦇</div><h3 data-e="p11.11">選夥伴</h3><p data-b="p11.b6" data-e="p11.12">黃金蝙蝠、宋江陣娃娃、米寶<br>三選一</p></div>
   </div>
-  <div class="tip">💡 人數到齊後，老師按「開始冒險 ▶」。每題時間到或全部作答完，會自動公布答案與解析。</div>
+  <div class="tip" data-b="p11.b7" data-e="p11.13">💡 人數到齊後，老師按「開始冒險 ▶」。每題時間到或全部作答完，會自動公布答案與解析。</div>
 </section>
 
 <!-- 12 夥伴進化 -->
-<section class="s" data-t="夥伴與進化">
-  <div class="kick">夥伴系統</div>
-  <h2>這一場答對越多，夥伴當場進化</h2>
+<section data-id="p12" class="s" data-t="夥伴與進化">
+  <div class="kick" data-e="p12.0">夥伴系統</div>
+  <h2 data-b="p12.b0" data-e="p12.1">這一場答對越多，夥伴當場進化</h2>
   <div class="evo">
-    <div class="cr"><div class="sv" data-cr="rice:0"></div>米寶寶</div><div class="ar">➜</div>
-    <div class="cr"><div class="sv" data-cr="rice:1"></div>稻香米寶</div><div class="ar">➜</div>
-    <div class="cr"><div class="sv" data-cr="rice:2"></div>金穗米寶</div>
+    <div class="cr"><div class="sv" data-cr="rice:0"></div><x-t data-e="p12.2">米寶寶</x-t></div><div class="ar" data-e="p12.3">➜</div>
+    <div class="cr"><div class="sv" data-cr="rice:1"></div><x-t data-e="p12.4">稻香米寶</x-t></div><div class="ar" data-e="p12.5">➜</div>
+    <div class="cr"><div class="sv" data-cr="rice:2"></div><x-t data-e="p12.6">金穗米寶</x-t></div>
   </div>
   <div class="grid g3" style="margin-top:24px">
-    <div class="card c3"><h3>⭐ 怎麼計分</h3><p>每題固定 <b>20 秒</b>，答對得 <b>1 分</b>，不比速度，慢慢想也沒關係</p></div>
-    <div class="card c2"><h3>🌱 什麼時候進化</h3><p>答對全部題數的 <b>1/3</b> 進化成成長期、<b>2/3</b> 進化成究極期；平板上會播放簡短進化動畫</p></div>
-    <div class="card c4"><h3>🔄 每場重新開始</h3><p>不用記暱稱，每一場大家都從幼年期出發</p></div>
+    <div class="card c3" data-b="p12.b1"><h3 data-e="p12.7">⭐ 怎麼計分</h3><p data-b="p12.b2" data-e="p12.8">每題固定 <b>20 秒</b>，答對得 <b>1 分</b>，不比速度，慢慢想也沒關係</p></div>
+    <div class="card c2" data-b="p12.b3"><h3 data-e="p12.9">🌱 什麼時候進化</h3><p data-b="p12.b4" data-e="p12.10">答對全部題數的 <b>1/3</b> 進化成成長期、<b>2/3</b> 進化成究極期；平板上會播放簡短進化動畫</p></div>
+    <div class="card c4" data-b="p12.b5"><h3 data-e="p12.11">🔄 每場重新開始</h3><p data-b="p12.b6" data-e="p12.12">不用記暱稱，每一場大家都從幼年期出發</p></div>
   </div>
 </section>
 
 <!-- 12b 全部夥伴進化圖 -->
-<section class="s" data-t="全部夥伴進化圖">
-  <div class="kick">夥伴圖鑑</div>
-  <h2 style="margin-bottom:14px">3 種夥伴・3 個進化階段</h2>
+<section data-id="p13" class="s" data-t="全部夥伴進化圖">
+  <div class="kick" data-e="p13.0">夥伴圖鑑</div>
+  <h2 style="margin-bottom:14px" data-b="p13.b0" data-e="p13.1">3 種夥伴・3 個進化階段</h2>
   <div class="dexg" id="dexg"></div>
 </section>
 
 <!-- 14 新增關卡 -->
-<section class="s" data-t="新增關卡">
-  <div class="kick">不用重新部署・網址不變</div>
-  <h2>新增一組關卡，5 個步驟</h2>
+<section data-id="p14" class="s" data-t="新增關卡">
+  <div class="kick" data-e="p14.0">不用重新部署・網址不變</div>
+  <h2 data-b="p14.b0" data-e="p14.1">新增一組關卡，5 個步驟</h2>
   <div class="steps">
-    <div class="step"><div class="num">1</div><div><h3>在產生器準備題目，確認 ✅ 全部正確</h3></div></div>
-    <div class="step"><div class="num">2</div><div><h3>按「📋 複製題庫」</h3><p>分數會保持文字，貼到試算表不會變成日期　<a class='lk' href='generator.html#output' target='_blank'>🔗 打開產生器輸出區</a></p></div></div>
-    <div class="step"><div class="num">3</div><div><h3>試算表選單「🎮 課堂遊戲 → ➕ 新增空白題庫分頁」</h3><p>輸入名稱，例如「分數單元」，自動建立「題庫_分數單元」</p></div></div>
-    <div class="step"><div class="num">4</div><div><h3>點 A1 儲存格，貼上（Ctrl＋V／⌘＋V）</h3></div></div>
-    <div class="step"><div class="num">5</div><div><h3>重新整理遊戲網頁，「🗂️ 選擇題庫」就會出現新關卡</h3></div></div>
+    <div class="step" data-b="p14.b1"><div class="num" data-e="p14.2">1</div><div><h3 data-e="p14.3">在產生器準備題目，確認 ✅ 全部正確</h3></div></div>
+    <div class="step" data-b="p14.b2"><div class="num" data-e="p14.4">2</div><div><h3 data-e="p14.5">按「📋 複製題庫」</h3><p data-b="p14.b3"><x-t data-e="p14.6">分數會保持文字，貼到試算表不會變成日期</x-t>　<a class='lk' href='generator.html#output' target='_blank' data-e="p14.7">🔗 打開產生器輸出區</a></p></div></div>
+    <div class="step" data-b="p14.b4"><div class="num" data-e="p14.8">3</div><div><h3 data-e="p14.9">試算表選單「🎮 課堂遊戲 → ➕ 新增空白題庫分頁」</h3><p data-b="p14.b5" data-e="p14.10">輸入名稱，例如「分數單元」，自動建立「題庫_分數單元」</p></div></div>
+    <div class="step" data-b="p14.b6"><div class="num" data-e="p14.11">4</div><div><h3 data-e="p14.12">點 A1 儲存格，貼上（Ctrl＋V／⌘＋V）</h3></div></div>
+    <div class="step" data-b="p14.b7"><div class="num" data-e="p14.13">5</div><div><h3 data-e="p14.14">重新整理遊戲網頁，「🗂️ 選擇題庫」就會出現新關卡</h3></div></div>
   </div>
-<div class="ajie top" style="right:120px;bottom:-30px"><p>跟著做，<br>五步就完成！</p><img src="img/do.webp" alt="阿杰老師" style="height:590px"></div></section>
+<div class="ajie top" style="right:120px;bottom:-30px" data-b="p14.m0" data-m><p data-e="p14.15">跟著做，<br>五步就完成！</p><img src="img/do.webp" alt="阿杰老師" style="height:590px"></div></section>
 
 <!-- 15 分享給老師：管理者 -->
-<section class="s" data-t="分享給老師（管理者）">
-  <div class="kick">管理者專用</div>
-  <h2>分享給老師：每人一套自己的遊戲</h2>
+<section data-id="p15" class="s" data-t="分享給老師（管理者）">
+  <div class="kick" data-e="p15.0">管理者專用</div>
+  <h2 data-b="p15.b0" data-e="p15.1">分享給老師：每人一套自己的遊戲</h2>
   <div class="grid g2" style="grid-template-columns:1.1fr 1fr">
     <div class="steps">
-      <div class="step"><div class="num">1</div><div><h3>打開「老師範本」試算表</h3><p>在管理者的 Google 雲端硬碟</p></div></div>
-      <div class="step"><div class="num">2</div><div><h3>右上角「共用」加入老師 Email</h3><p>權限選「檢視者」；只有加入的老師能建立副本</p></div></div>
-      <div class="step"><div class="num">3</div><div><h3>把「建立副本」連結傳給老師</h3><p>網址結尾是 <b>/copy</b>，可貼到 LINE 或 Email</p></div></div>
-      <div class="step"><div class="num">4</div><div><h3>產生器 HTML 檔一起分享</h3><p>老師用電腦瀏覽器打開就能出題　<a class='lk' href='generator.html' target='_blank'>🔗 打開產生器</a></p></div></div>
+      <div class="step" data-b="p15.b1"><div class="num" data-e="p15.2">1</div><div><h3 data-e="p15.3">打開「老師範本」試算表</h3><p data-b="p15.b2" data-e="p15.4">在管理者的 Google 雲端硬碟</p></div></div>
+      <div class="step" data-b="p15.b3"><div class="num" data-e="p15.5">2</div><div><h3 data-e="p15.6">右上角「共用」加入老師 Email</h3><p data-b="p15.b4" data-e="p15.7">權限選「檢視者」；只有加入的老師能建立副本</p></div></div>
+      <div class="step" data-b="p15.b5"><div class="num" data-e="p15.8">3</div><div><h3 data-e="p15.9">把「建立副本」連結傳給老師</h3><p data-b="p15.b6" data-e="p15.10">網址結尾是 <b>/copy</b>，可貼到 LINE 或 Email</p></div></div>
+      <div class="step" data-b="p15.b7"><div class="num" data-e="p15.11">4</div><div><h3 data-e="p15.12">產生器 HTML 檔一起分享</h3><p data-b="p15.b8"><x-t data-e="p15.13">老師用電腦瀏覽器打開就能出題</x-t>　<a class='lk' href='generator.html' target='_blank' data-e="p15.14">🔗 打開產生器</a></p></div></div>
     </div>
-    <div class="card c3" style="justify-content:center">
-      <h3>🛡️ 重點觀念</h3>
-      <p>・每位老師有<b>自己的試算表、題庫、成績與遊戲網址</b>，資料完全分開</p>
-            <p>・範本會隨管理者更新；舊副本要新功能需重新建立</p>
+    <div class="card c3" style="justify-content:center" data-b="p15.b9">
+      <h3 data-e="p15.15">🛡️ 重點觀念</h3>
+      <p data-b="p15.b10" data-e="p15.16">・每位老師有<b>自己的試算表、題庫、成績與遊戲網址</b>，資料完全分開</p>
+            <p data-b="p15.b11" data-e="p15.17">・範本會隨管理者更新；舊副本要新功能需重新建立</p>
     </div>
   </div>
 </section>
 
 <!-- 16 老師建立自己的遊戲 -->
-<section class="s" data-t="老師建立自己的遊戲">
-  <div class="kick">給受邀老師・第一次約 5 分鐘</div>
-  <h2>建立自己的遊戲網址</h2>
+<section data-id="p16" class="s" data-t="老師建立自己的遊戲">
+  <div class="kick" data-e="p16.0">給受邀老師・第一次約 5 分鐘</div>
+  <h2 data-b="p16.b0" data-e="p16.1">建立自己的遊戲網址</h2>
   <div class="steps">
-    <div class="step"><div class="num">1</div><div><h3>打開管理者給的連結 → 按「建立副本」</h3><p>遊戲程式會一起複製；副本自動放好「題庫_範例」和「設定」</p></div></div>
-    <div class="step"><div class="num">2</div><div><h3>選單「🎮 課堂遊戲 → 🚀 建立我的遊戲網址」</h3><p>沒看到選單就重新整理一次；畫面會一步一步帶你做</p></div></div>
-    <div class="step"><div class="num">3</div><div><h3>Apps Script「部署 → 新增部署作業 → 網頁應用程式」</h3><p>執行身分「我」、存取權「所有人」→ 部署 → 授權（進階 → 前往 → 允許）</p></div></div>
-    <div class="step"><div class="num">4</div><div><h3>複製網頁應用程式網址，加入書籤</h3><p>這就是你自己的遊戲網址；之後新增題目只要改自己的試算表</p></div></div>
+    <div class="step" data-b="p16.b1"><div class="num" data-e="p16.2">1</div><div><h3 data-e="p16.3">打開管理者給的連結 → 按「建立副本」</h3><p data-b="p16.b2" data-e="p16.4">遊戲程式會一起複製；副本自動放好「題庫_範例」和「設定」</p></div></div>
+    <div class="step" data-b="p16.b3"><div class="num" data-e="p16.5">2</div><div><h3 data-e="p16.6">選單「🎮 課堂遊戲 → 🚀 建立我的遊戲網址」</h3><p data-b="p16.b4" data-e="p16.7">沒看到選單就重新整理一次；畫面會一步一步帶你做</p></div></div>
+    <div class="step" data-b="p16.b5"><div class="num" data-e="p16.8">3</div><div><h3 data-e="p16.9">Apps Script「部署 → 新增部署作業 → 網頁應用程式」</h3><p data-b="p16.b6" data-e="p16.10">執行身分「我」、存取權「所有人」→ 部署 → 授權（進階 → 前往 → 允許）</p></div></div>
+    <div class="step" data-b="p16.b7"><div class="num" data-e="p16.11">4</div><div><h3 data-e="p16.12">複製網頁應用程式網址，加入書籤</h3><p data-b="p16.b8" data-e="p16.13">這就是你自己的遊戲網址；之後新增題目只要改自己的試算表</p></div></div>
   </div>
-<div class="ajie top" style="right:96px;bottom:86px"><p>第一次做，<br>大約 5 分鐘！</p><img src="img/point.webp" alt="阿杰老師" style="height:455px"></div></section>
+<div class="ajie top" style="right:96px;bottom:86px" data-b="p16.m0" data-m><p data-e="p16.14">第一次做，<br>大約 5 分鐘！</p><img src="img/point.webp" alt="阿杰老師" style="height:455px"></div></section>
 
 <!-- 17 成績分析 -->
-<section class="s" data-t="成績與分析">
-  <div class="kick">課後</div>
-  <h2>遊戲結束，資料自動進試算表</h2>
+<section data-id="p17" class="s" data-t="成績與分析">
+  <div class="kick" data-e="p17.0">課後</div>
+  <h2 data-b="p17.b0" data-e="p17.1">遊戲結束，資料自動進試算表</h2>
   <div class="grid g2">
-    <div class="card c2"><div class="ic">📝</div><h3>成績紀錄</h3><p>每位學生每一題的作答、對錯與得分</p></div>
-    <div class="card c1"><div class="ic">📊</div><h3>答錯率分析</h3><p>哪一題全班最常錯，作為補救教學依據</p></div>
+    <div class="card c2" data-b="p17.b1"><div class="ic" data-e="p17.2">📝</div><h3 data-e="p17.3">成績紀錄</h3><p data-b="p17.b2" data-e="p17.4">每位學生每一題的作答、對錯與得分</p></div>
+    <div class="card c1" data-b="p17.b3"><div class="ic" data-e="p17.5">📊</div><h3 data-e="p17.6">答錯率分析</h3><p data-b="p17.b4" data-e="p17.7">哪一題全班最常錯，作為補救教學依據</p></div>
   </div>
-  <div class="tip">💡 選單「📝 由目前題庫分頁建立 Google 表單測驗」，可把同一組題目變成回家作業。</div>
+  <div class="tip" data-b="p17.b5" data-e="p17.8">💡 選單「📝 由目前題庫分頁建立 Google 表單測驗」，可把同一組題目變成回家作業。</div>
 </section>
 
 <!-- 18 結尾 -->
-<section class="s dark" data-t="結尾">
-  <div class="kick">一起來試玩！</div>
-  <h1>讓每一堂複習<br>都像冒險</h1>
-  <p class="lead" style="margin-top:28px">現場示範：老師開遊戲 → 大家用手機加入 → 一起挑戰</p>
+<section data-id="p18" class="s dark" data-t="結尾">
+  <div class="kick" data-e="p18.0">一起來試玩！</div>
+  <h1 data-b="p18.b0" data-e="p18.1">讓每一堂複習<br>都像冒險</h1>
+  <p class="lead" style="margin-top:28px" data-b="p18.b1" data-e="p18.2">現場示範：老師開遊戲 → 大家用手機加入 → 一起挑戰</p>
   <div class="dlbox">
-    <a class='dl' download='Kahoot試題匯入產生器.html' href='generator.html'>⬇️ 下載試題匯入產生器</a>
-    <p>下載後存在電腦裡，用 Chrome 打開就能出題，不用安裝<br>也可以先 <a class='lk' href='generator.html' target='_blank'>🔗 直接線上使用</a></p>
+    <a class='dl' download='Kahoot試題匯入產生器.html' href='generator.html' data-e="p18.3">⬇️ 下載試題匯入產生器</a>
+    <p data-b="p18.b2"><x-t data-e="p18.4">下載後存在電腦裡，用 Chrome 打開就能出題，不用安裝<br>也可以先</x-t> <a class='lk' href='generator.html' target='_blank' data-e="p18.5">🔗 直接線上使用</a></p>
   </div>
-  <div class="ajie top" style="right:56px;bottom:84px"><p>老師們，<br>換你們試試看！</p><img src="img/yay.webp" alt="阿杰老師" style="height:600px"></div><div class="crs trio" style="position:absolute;right:392px;bottom:92px">
+  <div class="ajie top" style="right:56px;bottom:84px" data-b="p18.m0" data-m><p data-e="p18.6">老師們，<br>換你們試試看！</p><img src="img/yay.webp" alt="阿杰老師" style="height:600px"></div><div class="crs trio" style="position:absolute;right:392px;bottom:92px">
     <div class="cr"><div class="sv" data-cr="bat:2" style="width:190px;height:190px"></div></div>
     <div class="cr"><div class="sv" data-cr="sjz:2" style="width:210px;height:210px"></div></div>
     <div class="cr"><div class="sv" data-cr="rice:2" style="width:190px;height:190px"></div></div>
   </div>
-  <div class="foot" style="opacity:.8">王朝杰主任製作</div>
+  <div class="foot" style="opacity:.8" data-e="p18.7">王朝杰主任製作</div>
 </section>
 
 </div>
-<div id="nav"><button id="pv">◀ 上一頁</button><span id="no">1 / 1</span><button id="nx">下一頁 ▶</button><button id="ovb" title="目錄（O）">☰ 目錄</button><button id="fs" title="全螢幕（F）">⛶</button></div>
+</div><div id="bar"><button id="pv">◀ 上一頁</button><span id="no">1 / 1</span><button id="nx">下一頁 ▶</button><button id="mb" title="目錄（O）">☰ 目錄</button><button id="fs" title="全螢幕（F）">⛶</button></div>
 <div id="ov"></div>
 <script>
 /* ===== 新嘉小勇士：3 種夥伴 × 3 階進化（2D SVG） ===== */
@@ -556,15 +560,17 @@ function fracWord(s) {
   document.querySelectorAll('[data-cr]').forEach(el => { const [id, stg] = el.dataset.cr.split(':'); try { el.innerHTML = creatureSVG(id, +stg); } catch (e) {} });
   S.forEach((s, i) => { if (!s.classList.contains('dark') && i) s.insertAdjacentHTML('beforeend', '<div class="foot">新嘉小勇士闖關｜教師研習</div>'); s.insertAdjacentHTML('beforeend', `<div class="pg">${i + 1} / ${N}</div>`); });
   let cur = Math.min(N - 1, Math.max(0, (parseInt(location.hash.slice(1)) || 1) - 1));
-  const fit = () => { const k = Math.min(innerWidth / 1600, innerHeight / 900); st.style.transform = `translate(-50%,-50%) scale(${k})`; };
+  const VW = document.getElementById('view');
+  const fit = () => { const k = Math.min(VW.clientWidth / 1600, VW.clientHeight / 900); st.style.transform = `translate(${(VW.clientWidth - 1600 * k) / 2}px,${(VW.clientHeight - 900 * k) / 2}px) scale(${k})`; };
   const show = i => { cur = Math.max(0, Math.min(N - 1, i)); S.forEach((s, j) => s.classList.toggle('on', j === cur)); document.getElementById('no').textContent = `${cur + 1} / ${N}`; document.getElementById('prog').style.width = ((cur + 1) / N * 100) + '%'; history.replaceState(null, '', '#' + (cur + 1)); };
+  window.DKgo = show;
   const ov = document.getElementById('ov');
   const toggleOv = () => { if (ov.classList.toggle('on')) ov.innerHTML = S.map((s, i) => `<div data-i="${i}" class="${i === cur ? 'cur' : ''}"><small>第 ${i + 1} 頁</small>${s.dataset.t}</div>`).join(''); };
   ov.onclick = e => { const d = e.target.closest('[data-i]'); if (d) { show(+d.dataset.i); ov.classList.remove('on'); } };
   const fsToggle = () => { document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen().catch(() => {}); };
   document.getElementById('pv').onclick = () => show(cur - 1);
   document.getElementById('nx').onclick = () => show(cur + 1);
-  document.getElementById('ovb').onclick = toggleOv;
+  document.getElementById('mb').onclick = toggleOv;
   document.getElementById('fs').onclick = fsToggle;
   addEventListener('keydown', e => {
     if (['ArrowRight', 'PageDown', ' ', 'Enter'].includes(e.key)) { e.preventDefault(); show(cur + 1); }
@@ -573,11 +579,310 @@ function fracWord(s) {
     else if (e.key === 'f' || e.key === 'F') fsToggle();
     else if (e.key === 'o' || e.key === 'O' || e.key === 'Escape') { if (e.key !== 'Escape' || ov.classList.contains('on')) toggleOv(); }
   });
-  st.addEventListener('click', e => { if (e.target.closest('a,button')) return; const x = e.clientX / innerWidth; show(x < .3 ? cur - 1 : cur + 1); });
+  st.addEventListener('click', e => { if (e.target.closest('a,button') || document.body.classList.contains('ink')) return; const x = e.clientX / innerWidth; show(x < .3 ? cur - 1 : cur + 1); });
   let tx = null; addEventListener('touchstart', e => tx = e.touches[0].clientX, { passive: true });
   addEventListener('touchend', e => { if (tx == null) return; const dx = e.changedTouches[0].clientX - tx; if (Math.abs(dx) > 50) show(cur + (dx < 0 ? 1 : -1)); tx = null; });
   addEventListener('resize', fit); fit(); show(cur);
 })();
 </script>
+<div id="menu" hidden></div><div id="note" hidden></div>
+<script></script>
+<!-- 編輯工具：E 改字、B 排順序 -->
+<style>
+#edbar,#ednote,#edbd,#edpw,#edmsg,#edout{font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;color:#2B0A52;font-size:17px;line-height:1.5}
+#edbar,.bdtop{display:flex;align-items:center;gap:10px;background:#FFC93C;padding:0 14px;height:56px;color:#2B0A52}
+#edbar{position:fixed;inset:0 0 auto;z-index:20}#edbar b,.bdtop b{color:inherit;font-size:18px;white-space:nowrap}
+#edbar .m,.bdtop .m{flex:1;min-width:0;font-size:15px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}#edbar .m.w{color:#A3002F;font-weight:700}
+.edb{font:inherit;font-size:16px;font-weight:700;background:#fff;color:#2B0A52;border:1px solid #8A5E00;border-radius:8px;min-height:40px;padding:0 12px;cursor:pointer;white-space:nowrap}.edb:hover{background:#FFF3CE}.edb:disabled{opacity:.45;cursor:default}.edb.p{background:#2B0A52;color:#fff}
+#edfmt{position:fixed;inset:56px 0 auto;height:50px;z-index:20;display:flex;align-items:center;gap:8px;padding:0 14px;background:#FFF3CE;border-bottom:1px solid #C99A3F;font:16px/1.4 "Noto Sans TC","PingFang TC",sans-serif;color:#2B0A52;overflow-x:auto}
+#edfmt .edb{min-height:36px;min-width:38px;padding:0 9px}#edfmt .edb[aria-pressed=true]{background:#2B0A52;color:#fff}#edfmt i.v{width:1px;height:26px;background:#C99A3F;flex:none}#edfmt label{white-space:nowrap}
+#edfmt input[type=number]{font:inherit;width:64px;height:36px;border:1px solid #8A5E00;border-radius:8px;padding:0 6px;color:inherit;background:#fff}#edfmt .c{width:28px;height:28px;border-radius:50%;border:2px solid #6B5A80;padding:0;cursor:pointer;flex:none}#edfmt input[type=color]{width:40px;height:34px;padding:2px;border:1px solid #8A5E00;border-radius:8px;background:#fff;flex:none}
+body.eding #stage :is([data-m] img,img[data-m]){pointer-events:auto;cursor:move;touch-action:none;-webkit-user-drag:none}body.eding #stage :is([data-m] img,img[data-m]):hover{outline:3px dashed #FFC93C}
+#edfr.im :is(.hde,.hds){display:none}#edfr{position:fixed;z-index:19;pointer-events:none;border:2px solid #4DA3FF}#edfr button{position:absolute;pointer-events:auto;touch-action:none;background:#fff;border:3px solid #1769C2;padding:0;border-radius:5px}
+#edfr .hde,#edfr .hds,#edfr .hdse{width:18px;height:18px}#edfr .hde{right:-10px;top:calc(50% - 9px);cursor:ew-resize}#edfr .hds{bottom:-10px;left:calc(50% - 9px);cursor:ns-resize}#edfr .hdse{right:-10px;bottom:-10px;cursor:nwse-resize}
+#edfr .tl{position:absolute;left:-2px;top:-42px;display:flex;gap:6px}#edfr .tl button{position:static;height:32px;padding:0 10px;font:700 15px "Noto Sans TC","PingFang TC",sans-serif;color:#12407A;white-space:nowrap;cursor:pointer}#edfr .tl .mvb{cursor:move}#edfr .tl .del{color:#A3002F;border-color:#A3002F}#edfr.low .tl{top:auto;bottom:-44px}#edfr.out{border-color:#FFC93C;border-width:3px}
+#ednote{position:fixed;inset:auto 0 54px;height:112px;background:#F6F0FF;padding:8px 14px;display:flex;gap:12px;z-index:20}#ednote label{font-weight:700;width:5em;padding-top:8px}
+#ednote textarea,.bdc textarea,#edout textarea{font:inherit;flex:1;color:#2B0A52;background:#fff;border:1px solid #9A86B8;border-radius:8px;padding:8px 10px;resize:none}
+body.eding #view{inset:106px 0 166px}body.eding #note{display:none}
+body.eding #stage [data-e]{outline:2px dashed rgba(77,255,176,.85);outline-offset:3px;cursor:text;caret-color:#4DFFB0;pointer-events:auto;user-select:text;-webkit-user-select:text;min-width:.6em}
+body.eding #stage :is(.pr,.mock,.ajie,.go,.cp,th) [data-e],body.eding #stage :is(.pr,.go,.cp,.ajie p,th)[data-e]{caret-color:#C4156F;outline-color:#D6247F}
+body.eding #stage [data-e]:hover{outline-style:solid}body.eding #stage [data-e]:focus{outline:4px solid #4DA3FF}
+body.eding #stage [data-e].ch{outline-color:#FF7DBB;outline-style:solid}
+#edpw,#edout{margin:auto;border:0;border-radius:18px;padding:26px 28px;width:min(440px,calc(100vw - 32px));background:#fff}#edpw::backdrop,#edout::backdrop{background:rgba(18,2,42,.7)}
+#edpw h2,#edout h2{font-size:24px;margin-bottom:8px}#edpw input{font:inherit;font-size:20px;width:100%;padding:10px 12px;border:2px solid #9A86B8;border-radius:10px;margin:12px 0 4px}#edpw .e{color:#B00032;font-weight:700;min-height:1.6em}#edpw .r,#edout .r{display:flex;gap:10px;justify-content:flex-end;margin-top:10px}
+#edout{width:min(720px,calc(100vw - 32px))}#edout textarea{width:100%;height:46vh}
+#edmsg{position:fixed;left:50%;bottom:76px;transform:translateX(-50%);background:#12022A;color:#fff;border:2px solid #FFC93C;border-radius:14px;padding:12px 22px;z-index:40;max-width:min(680px,calc(100vw - 32px))}
+#edbd{position:fixed;inset:0;z-index:30;background:#EDE4FA;display:flex;flex-direction:column}
+#edbd .w{flex:1;min-height:0;display:grid;grid-template-columns:1fr 300px}#edbd .l{overflow:auto;padding:16px;display:grid;gap:16px;align-content:start}
+#edbd .deck{grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}#edbd .pk{display:flex;flex-direction:column;min-height:0;background:#D8C8F0;border-left:3px dashed #7A2FB5}#edbd .pk>h2{font-size:20px;padding:12px 16px 0}#edbd .pk>p{font-size:15px;padding:0 16px}#edbd .pk .l{flex:1}
+.bdc{background:#fff;border:2px solid #C7B3E3;border-radius:14px;padding:10px;display:flex;flex-direction:column;gap:8px;min-width:0}.bdc.drag{opacity:.45;border:3px dashed #C4156F}.bdc.mv{border-color:#C4156F}
+.bdc>.h{display:flex;gap:8px;font-weight:700;font-size:16px}.bdc>.h span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.bdc>.h em{font-style:normal;color:#B0125F;white-space:nowrap;margin-left:auto}
+.bdc>.t{position:relative;aspect-ratio:16/9;overflow:hidden;border-radius:8px;cursor:grab;background:#25094A;container-type:inline-size}.bdc>.t>*{pointer-events:none}
+#edbd .t #stage{transform:scale(calc(100cqw / var(--sw,1600px)));transform-origin:0 0}#edbd .t section{display:flex}#edbd .t *,#edbd .t *::before{animation:none!important}
+.bdc>.r{display:flex;gap:6px}.bdc>.r .edb{min-height:36px;padding:0 10px;font-size:15px;border-color:#9A86B8}.bdc>.r .edb:last-child{margin-left:auto}.bdc textarea{flex:none;height:62px;font-size:15px}
+@media(max-width:1420px){#edbar,#edfmt{gap:6px;padding:0 8px}#edbar .edb,#edfmt .edb{padding:0 7px;font-size:15px}#edfmt .edb{min-width:32px}#edfmt .c{width:24px;height:24px}}
+@media(max-width:900px){#edbd .w{grid-template-columns:1fr 210px}#edbar .m,.bdtop .m{display:none}#edbar,.bdtop{overflow-x:auto}}
+@media print{#edfmt,#edfr,#edbar,#ednote,#edbd,#edmsg,#edpw,#edout{display:none!important}}
+</style>
+<div id="edbar" hidden><b>✏️ 編輯中</b><span class="m"></span><button class="edb" data-a="undo">復原</button><button class="edb" data-a="redo">重做</button><button class="edb" data-a="reset">這頁恢復原文</button><button class="edb" data-a="board">排順序 B</button><button class="edb p" data-a="copy">複製修改清單</button><button class="edb" data-a="save">下載</button><button class="edb" data-a="lock">鎖定</button><button class="edb" data-a="close">完成 Esc</button></div>
+<div id="edfmt" role="toolbar" aria-label="文字格式" hidden><button class="edb" data-f="add">＋文字方塊</button><i class="v"></i><label for="edsz">字級</label><button class="edb" data-f="dn" aria-label="字變小">－</button><input id="edsz" type="number" min="10" max="300"><button class="edb" data-f="up" aria-label="字變大">＋</button><i class="v"></i><button class="edb" data-f="b" aria-label="粗體"><b>B</b></button><button class="edb" data-f="i" aria-label="斜體"><em>I</em></button><button class="edb" data-f="u" aria-label="底線"><u>U</u></button><i class="v"></i><label>顏色</label><span id="edcs" style="display:flex;gap:6px"></span><input id="edcc" type="color" value="#ffc93c" aria-label="其他顏色"><i class="v"></i><button class="edb" data-f="left">靠左</button><button class="edb" data-f="center">置中</button><button class="edb" data-f="right">靠右</button><i class="v"></i><button class="edb" data-f="clr">清除格式</button><button class="edb" data-f="auto">方框還原</button></div>
+<div id="edfr" hidden><button class="hde" data-h="e" aria-label="調整寬度"></button><button class="hds" data-h="s" aria-label="調整高度"></button><button class="hdse" data-h="se" aria-label="連字一起縮放"></button><span class="tl"><button class="mvb" data-h="mv">✥ 移動</button><button class="sel">選外框</button><button class="del">刪除</button></span></div>
+<div id="ednote" hidden><label for="ednt">講者備註</label><textarea id="ednt"></textarea></div>
+<div id="edbd" hidden><div class="bdtop"><b>🗂️ Story Board</b><span class="m">拖曳縮圖換順序。這裡先記下來，交給 AI 寫回後，播放順序才會改變。</span><button class="edb" data-a="bundo">復原</button><button class="edb" data-a="breset">恢復原順序</button><button class="edb" data-a="edit">編輯 E</button><button class="edb p" data-a="copy">複製修改清單</button><button class="edb" data-a="save">下載</button><button class="edb" data-a="lock">鎖定</button><button class="edb" data-a="close">完成 Esc</button></div>
+<div class="w"><div class="l deck"></div><div class="pk"><h2>🅿️ 停車場</h2><p>不要的頁先拖到這裡，隨時可以拖回去。</p><div class="l park"></div></div></div></div>
+<dialog id="edpw"><form><h2>輸入編輯密碼</h2><p></p><input type="password" autocomplete="off" aria-label="編輯密碼"><p class="e" role="alert"></p><div class="r"><button type="button" class="edb">取消 Esc</button><button class="edb p">進入編輯</button></div></form></dialog>
+<dialog id="edout"><h2>請手動複製修改清單</h2><textarea readonly></textarea><div class="r"><button class="edb p">關閉</button></div></dialog>
+<div id="edmsg" role="status" hidden></div>
+<script>
+(()=>{if(document.documentElement.classList.contains('notool'))return;const C={"id": "xinjia-yongshi", "title": "新嘉小勇士闖關", "base": "cbe17711473e", "applied": [], "verifier": "v1.600000.QvfHCaFz2dIYDfRKgl6svA==.6K3WePWjlICuTDzm3pwfL3u/6UvhiXS1IM8gJeWBCGA="},KEY='deck-edit:'+C.id,Q=i=>document.getElementById(i);
+const stage=Q('stage'),SW=stage.offsetWidth,SH=stage.offsetHeight,P=[...stage.querySelectorAll(':scope>section')],IDS=P.map(s=>s.dataset.id),BY=Object.fromEntries(P.map(s=>[s.dataset.id,s]));
+const U=new Map([...stage.querySelectorAll('[data-e]')].map(e=>[e.dataset.e,e])),bar=Q('edbar'),nb=Q('ednote'),nt=Q('ednt'),bd=Q('edbd'),pw=Q('edpw'),out=Q('edout'),B=document.body;
+const deck=bd.querySelector('.deck'),lot=bd.querySelector('.park');const BX=new Map([...stage.querySelectorAll('[data-b]')].map(e=>[e.dataset.b,e])),fm=Q('edfmt'),fr=Q('edfr'),sz=Q('edsz');let mode='',want='',open=false,undo=[],redo=[],bundo=[],last='',lastT=0,tm,cu=null,rng=null,busy=false;
+const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+// 只留下文字、換行和允許的格式
+const hex=c=>{const m=/^#([0-9a-f]{3}|[0-9a-f]{6})$/i.exec(c||'');if(m)return('#'+(m[1].length===3?m[1].replace(/./g,'$&$&'):m[1])).toLowerCase();const r=/^rgba?\((\d+), ?(\d+), ?(\d+)/.exec(c||'');return r?'#'+[1,2,3].map(i=>(+r[i]).toString(16).padStart(2,'0')).join(''):''};
+function css1(c){const y=c.style,o=[],k=hex(y.color||c.getAttribute('color')||'');if(k)o.push('color:'+k);if(/^\d+(\.\d+)?px$/.test(y.fontSize))o.push('font-size:'+y.fontSize);const w=y.fontWeight;if(/^(\d00|normal|bold)$/.test(w))o.push('font-weight:'+w);if(/^(normal|italic)$/.test(y.fontStyle))o.push('font-style:'+y.fontStyle);const d=y.textDecorationLine||y.textDecoration;if(/^(none|underline)$/.test(d))o.push('text-decoration:'+d);return o.join(';')}
+function ser(el){const pre=el.classList.contains('pr'),w=(n,b)=>{let r='';n.childNodes.forEach(c=>{if(c.nodeType===3)r+=esc(c.data.replace(/\u00a0/g,' '));else if(c.nodeType===1){const t=c.tagName;if(t==='BR')r+=pre?'\n':'<br>';else if(/^(STYLE|SCRIPT)$/.test(t));else{const bo=/^(B|STRONG)$/.test(t)&&!b;let x=w(c,b||bo);if(!x)return;const y=css1(c);if(y)x=`<span data-f style="${y}">${x}</span>`;if(bo)x='<b>'+x+'</b>';if(/^(I|EM)$/.test(t))x='<em>'+x+'</em>';if(t==='U')x='<u>'+x+'</u>';r+=(/^(DIV|P)$/.test(t)&&r?(pre?'\n':'<br>'):'')+x}}});return r};return w(el,el.tagName==='B').replace(/(\s|<br>)+$/,'').replace(/^(\s|<br>)+/,'')}
+const clean=(h,el)=>{const t=document.createElement('template');t.innerHTML=h;const d=document.createElement('div');if(el.classList.contains('pr'))d.className='pr';d.append(t.content);return ser(d)};
+const val=e=>e.tagName==='ASIDE'?esc(e.textContent.trim()):ser(e);
+const nz=h=>h.replace(/\s*<br>\s*/g,'<br>').replace(/\s+/g,' ').trim();
+const ORG=new Map([...U].map(([k,e])=>[k,ser(e)])),RAW=new Map([...U].map(([k,e])=>[k,e.innerHTML]));
+let st={base:C.base,edits:{},css:{},nw:[],order:null,park:[],img:{},exp:{},stale:[]};
+try{const o=JSON.parse(localStorage.getItem(KEY)||'null');if(o&&o.edits)st={...st,...o}}catch(e){}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){msg('這個瀏覽器無法暫存修改。離開前請先複製或下載修改清單。',9000)}}
+const OS=new Map([...U.values(),...BX.values()].map(e=>[e,e.getAttribute('style')])),tgt=k=>U.get(k)||BX.get(k),pid=k=>k.split('.')[0];
+const OSIG=new Map([...U,...BX].map(([k,e])=>[k,e.textContent.replace(/\s+/g,' ').trim().slice(0,60)]));
+function restyle(e){const o=OS.get(e);if(o==null)e.removeAttribute('style');else e.setAttribute('style',o);delete e.dataset.c;for(const k of new Set([e.dataset.e,e.dataset.b])){const c=k&&st.css[k];if(!c)continue;for(const[p,v]of Object.entries(c.p))e.style.setProperty(p,v);if(c.p.color)e.dataset.c=''}}
+function mk(k){const e=document.createElement('div');e.className='tb';e.dataset.e=e.dataset.b=k;BY[pid(k)].append(e);U.set(k,e);BX.set(k,e);ORG.set(k,'');RAW.set(k,'');OS.set(e,null);if(mode==='edit')e.contentEditable='true';return e}
+function applyAll(){for(const[k,e]of[...U])if(k.includes('.n')&&!st.nw.includes(k)){e.remove();U.delete(k);BX.delete(k);if(cu===e)cu=null}st.nw.forEach(k=>U.has(k)||mk(k));
+for(const[k,e]of U){const n=st.edits[k]?.n??ORG.get(k);if(nz(val(e))!==nz(n))put(k,n);else e.classList.toggle('ch',k in st.edits)}new Set([...U.values(),...BX.values()]).forEach(restyle)}
+// 簡報更新後：已寫回的暫存清掉，還沒交出的留著
+(()=>{const done=C.applied.map(i=>st.exp[i]).filter(Boolean);
+if(st.base!==C.base||done.length){for(const[k,v]of Object.entries(st.edits)){if(k.includes('.n'))continue;const cur=ORG.get(k),ap=done.some(d=>d.edits[k]===v.n);if(ap||cur!==undefined&&nz(cur)===nz(v.n))delete st.edits[k];else if(cur===undefined||nz(cur)!==nz(v.o)){const d=done.find(d=>d.edits[k]!==undefined);if(d&&cur!==undefined&&nz(cur)===nz(d.edits[k]))v.o=cur;else{st.stale.push(v);delete st.edits[k]}}}
+for(const[k,v]of Object.entries(st.css)){const j=JSON.stringify(v.p);if(k.includes('.n'))continue;if(done.some(d=>d.css?.[k]===j))delete st.css[k];else if(OSIG.get(k)!==v.o){st.stale.push({o:v.o,n:'格式：'+j});delete st.css[k]}}
+st.nw=st.nw.filter(k=>{const d=done.find(d=>d.nw?.includes(k));if(!d)return true;if(d.edits[k]!==st.edits[k]?.n||d.css[k]!==JSON.stringify(st.css[k]?.p))st.stale.push({o:'（已寫回的文字方塊）',n:st.edits[k]?.n||''});delete st.edits[k];delete st.css[k];return false});
+for(const k in st.img)if(done.some(d=>d.img[k]===st.img[k]))delete st.img[k];
+const sg=JSON.stringify([st.order,st.park]);if(done.some(d=>d.sg===sg)){st.order=null;st.park=[]}
+st.base=C.base;C.applied.forEach(i=>delete st.exp[i]);save();if(st.stale.length)setTimeout(()=>msg(`有 ${st.stale.length} 處暫存文字和新版簡報對不上，已放在修改清單最下方。`,9000),800)}
+const has=i=>BY[i];st.nw=st.nw.filter(k=>has(pid(k)));for(const k in st.css)if(!tgt(k)&&!st.nw.includes(k))delete st.css[k];st.park=st.park.filter(has);for(const k in st.img)if(!has(k))delete st.img[k];
+if(st.order||st.park.length){st.order=(st.order||IDS).filter(i=>has(i)&&!st.park.includes(i));IDS.forEach(i=>{if(!st.order.includes(i)&&!st.park.includes(i))st.order.push(i)})}same()})();
+function same(){if(st.order&&!st.park.length&&st.order.join()===IDS.join())st.order=null}
+function put(k,h){const e=U.get(k);if(!e)return;const o=ORG.get(k),n=clean(h,e);e.innerHTML=nz(n)===nz(o)?RAW.get(k):n;mark(k,n)}
+function mark(k,n){const e=U.get(k),o=ORG.get(k);if(nz(n)===nz(o))delete st.edits[k];else st.edits[k]={o,n};e.classList.toggle('ch',k in st.edits)}
+applyAll();
+const cur=()=>P.find(s=>s.classList.contains('on')),note=s=>s.querySelector(':scope>aside');
+function msg(t,d=4500){const m=Q('edmsg');m.textContent=t;m.hidden=false;clearTimeout(tm);tm=setTimeout(()=>m.hidden=true,d)}
+const count=()=>Object.keys(st.edits).filter(k=>!k.includes('.n')).length+st.nw.length+Object.keys(st.css).filter(k=>!k.includes('.n')).length+Object.values(st.img).filter(x=>x.trim()).length+(st.order?1:0)+st.stale.length;
+function over(s){const v=s.getBoundingClientRect(),g=v.width/SW,A=[...s.querySelectorAll('.ajie p,.ajie img')].map(e=>e.getBoundingClientRect());for(const e of s.querySelectorAll('[data-e]')){if(e.tagName==='ASIDE')continue;const r=document.createRange();r.selectNodeContents(e);for(const q of r.getClientRects()){if(!q.width)continue;if(q.right>v.right-16*g||q.left<v.left+14*g||q.bottom>v.bottom-14*g||q.top<v.top+14*g)return'這頁的字超出畫面了，請刪短一點。';if(!e.closest('.ajie,.tb')&&A.some(b=>b.left<q.right-1&&b.right>q.left+1&&b.top<q.bottom-1&&b.bottom>q.top+1))return'有字被人物擋到了，請刪短一點，或移動人物。'}}return''}
+function stat(){if(mode!=='edit')return;const s=cur(),w=over(s),m=bar.querySelector('.m'),n=count();m.textContent=w||(n?`已有 ${n} 項修改，暫存在這個瀏覽器`:'點虛線框裡的字直接打字；圖片可以直接拖曳');m.classList.toggle('w',!!w);const a=note(s);if(a&&document.activeElement!==nt)nt.value=a.textContent;if(cu&&!s.contains(cu)){cu=null;rng=null}frame();tool()}
+new MutationObserver(()=>stat()).observe(stage,{subtree:true,attributeFilter:['class']});
+addEventListener('resize',()=>requestAnimationFrame(stat));
+// ---- 密碼 ----
+const b64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+async function check(p){const[v,it,sa,h]=C.verifier.split('.');if(v!=='v1')return false;const k=await crypto.subtle.importKey('raw',new TextEncoder().encode(p.normalize('NFC')),'PBKDF2',false,['deriveBits']);const r=new Uint8Array(await crypto.subtle.deriveBits({name:'PBKDF2',hash:'SHA-256',salt:b64(sa),iterations:+it},k,256)),x=b64(h);let d=r.length^x.length;r.forEach((y,i)=>d|=y^x[i]);return d===0}
+const pi=pw.querySelector('input'),pe=pw.querySelector('.e'),pb=pw.querySelector('.r .p');
+function ask(m){if(open)return go(m);want=m;pi.value='';pe.textContent='';const ok=C.verifier&&window.crypto&&crypto.subtle;pi.hidden=pb.hidden=!ok;pw.querySelector('form>p').textContent=!C.verifier?'還沒有設定密碼。請打開「設定編輯密碼.html」產生驗證碼，再交給 AI 放進簡報。':!ok?'這個瀏覽器不支援密碼檢查，請改用新版 Chrome。':m==='edit'?'輸入正確後，就可以編輯這份簡報。':'輸入正確後，就可以排順序。';pw.showModal();if(ok)pi.focus()}
+pw.querySelector('form').onsubmit=async e=>{e.preventDefault();if(pb.hidden||pb.disabled)return;pb.disabled=true;pe.textContent='檢查中…';let ok=false;try{ok=await check(pi.value)}catch(x){}pb.disabled=false;pi.value='';if(!pw.open)return;if(ok){open=true;pw.close();go(want)}else{pe.textContent='密碼不正確，請再試一次。';pi.focus()}};
+pw.querySelector('.r button').onclick=()=>pw.close();pw.addEventListener('close',()=>{pi.value=''});out.querySelector('button').onclick=()=>out.close();
+// ---- 切換 ----
+function go(m){leave();mode=m;Q('menu').hidden=Q('note').hidden=true;if(m==='edit'){B.classList.add('eding');dispatchEvent(new Event('deck-edit'));bar.hidden=nb.hidden=fm.hidden=false;U.forEach(e=>{if(e.tagName!=='ASIDE'){e.contentEditable='true';e.spellcheck=false}});dispatchEvent(new Event('resize'));stat()}else if(m==='board'){dispatchEvent(new Event('deck-edit'));bd.hidden=false;draw()}}
+function leave(){if(mode==='edit'){document.activeElement?.blur();getSelection().removeAllRanges();cu=rng=null;fr.hidden=fm.hidden=true;const em=st.nw.filter(k=>!st.edits[k]);if(em.length){st.nw=st.nw.filter(k=>!em.includes(k));em.forEach(k=>delete st.css[k]);save();applyAll()}U.forEach(e=>{const h=val(e);if(e.tagName!=='ASIDE'&&nz(h)!==nz(ORG.get(e.dataset.e)))e.innerHTML=h;e.removeAttribute('contenteditable');e.removeAttribute('spellcheck')});B.classList.remove('eding');bar.hidden=nb.hidden=true;const a=note(cur());if(a)Q('note').textContent=a.textContent;dispatchEvent(new Event('resize'))}else if(mode==='board'){bd.hidden=true;deck.replaceChildren();lot.replaceChildren()}mode='';last=''}
+// ---- 改字 ----
+const snap=()=>JSON.stringify([st.edits,st.css,st.nw]);
+function push(k){const n=Date.now();if(!k||last!==k||n-lastT>1200){undo.push(snap());if(undo.length>200)undo.shift()}redo=[];last=k;lastT=n}
+function changed(u){const k=u.dataset.e,n=val(u);if(nz(n)===nz(st.edits[k]?.n??ORG.get(k))&&n===(st.edits[k]?.n??n))return;push(k);mark(k,n);save();stat()}
+stage.addEventListener('focusin',e=>{const u=e.target.closest('[data-e]');if(u&&mode==='edit'){if(u!==cu){rng=null;lv=0}cu=u;last='';frame();tool()}});
+stage.addEventListener('input',e=>{const u=e.target.closest('[data-e]');if(u&&mode==='edit'&&!busy)changed(u)});
+document.addEventListener('selectionchange',()=>{if(mode!=='edit')return;const g=getSelection();if(!g.rangeCount)return;const r=g.getRangeAt(0),n=r.commonAncestorContainer,u=(n.nodeType===1?n:n.parentElement)?.closest('#stage [data-e]');if(u&&u===cu){rng=r.cloneRange();tool()}});
+stage.addEventListener('paste',e=>{if(mode!=='edit')return;e.preventDefault();ins(e.clipboardData.getData('text/plain'))});
+stage.addEventListener('drop',e=>{if(mode==='edit')e.preventDefault()});stage.addEventListener('dragstart',e=>{if(mode==='edit')e.preventDefault()});
+function ins(t){t.replace(/\r/g,'').split('\n').forEach((x,i)=>{if(i)document.execCommand('insertLineBreak');if(x)document.execCommand('insertText',false,x)})}
+nt.addEventListener('input',()=>{const a=note(cur());if(!a)return;push(a.dataset.e);a.textContent=nt.value;mark(a.dataset.e,val(a));save();stat()});
+function back(a,b,m){const g=a.pop();last='';if(!g)return msg(m);b.push(snap());const o=JSON.parse(b.at(-1)),n=JSON.parse(g);[st.edits,st.css,st.nw]=n;rng=null;applyAll();save();
+const d=[...new Set([0,1].flatMap(i=>[...Object.keys(o[i]),...Object.keys(n[i])].filter(k=>JSON.stringify(o[i][k])!==JSON.stringify(n[i][k]))))],s=d.length&&BY[pid(d[0])];if(s&&s!==cur())DKgo(P.indexOf(s));const x=note(cur());if(x)nt.value=x.textContent;stat()}
+const doUndo=()=>back(undo,redo,'沒有可以復原的修改了。'),doRedo=()=>back(redo,undo,'沒有可以重做的修改了。');
+function reset(){const s=cur().dataset.id,H=k=>pid(k)===s;if(![...Object.keys(st.edits),...Object.keys(st.css),...st.nw].some(H))return msg('這一頁沒有修改。');push('');for(const o of[st.edits,st.css])for(const k in o)if(H(k))delete o[k];st.nw=st.nw.filter(k=>!H(k));applyAll();save();nt.value=note(cur())?.textContent||'';stat();msg('這一頁已恢復原狀。按「復原」可以找回剛才的修改。')}
+// ---- 格式 ----
+let lv=0;const chain=()=>{const a=[];if(cu){a.push(cu);for(let e=cu.parentElement;e&&e!==stage;e=e.parentElement)if(e.dataset.b)a.push(e)}return a},box=()=>{const a=chain();return a[Math.min(lv,a.length-1)]},gk=e=>e.dataset.b||e.dataset.e;
+const zo=e=>parseFloat(getComputedStyle(e).zoom)||1,za=e=>{let z=1;for(;e&&e!==stage;e=e.parentElement)z*=zo(e);return z};
+const geo=e=>{const r=e.getBoundingClientRect(),s=stage.getBoundingClientRect(),g=G();return{x:(r.left-s.left)/g,y:(r.top-s.top)/g,w:r.width/g,h:r.height/g,z:zo(e),za:za(e),s:sc(e),sa:sa(e)}},sc=e=>parseFloat(getComputedStyle(e).scale)||1,sa=e=>{let z=1;for(;e&&e!==stage;e=e.parentElement)z*=sc(e);return z},isM=e=>e&&'m' in e.dataset,GP=['translate','scale','transform-origin','width','max-width','min-height','height','flex','white-space','zoom','align-self'];
+const G=()=>stage.getBoundingClientRect().width/SW;
+function setCss(k,p,tag){push(tag||'');const c=st.css[k]??={o:OSIG.get(k)||'',p:{}};for(const[a,v]of Object.entries(p))if(v===null)delete c.p[a];else c.p[a]=v;if(!Object.keys(c.p).length)delete st.css[k];restyle(tgt(k));save();stat()}
+function anchor(){if(rng&&cu?.contains(rng.startContainer)){let n=rng.startContainer;if(n.nodeType===1)n=n.childNodes[rng.startOffset]||n;else if(!rng.collapsed&&rng.startOffset===n.length){const w=document.createTreeWalker(cu,4);w.currentNode=n;n=w.nextNode()||n}return n.nodeType===1?n:n.parentElement}return cu}
+function part(){return rng&&!rng.collapsed&&cu.contains(rng.commonAncestorContainer)&&rng.toString().trim().length<cu.textContent.trim().length}
+const und=e=>{for(;e&&e!==cu.parentElement;e=e.parentElement)if(getComputedStyle(e).textDecorationLine.includes('underline'))return true;return false};
+function tool(){if(mode!=='edit')return;fm.querySelectorAll('[data-f]:not([data-f=add]),input,.c').forEach(b=>b.disabled=!cu||isM(cu)&&b.dataset.f!=='auto');if(!cu||isM(cu)){sz.value='';return}const a=anchor(),y=getComputedStyle(a);if(document.activeElement!==sz)sz.value=Math.round(parseFloat(y.fontSize)*za(a));const P=(f,v)=>fm.querySelector(`[data-f=${f}]`).setAttribute('aria-pressed',v);P('b',+y.fontWeight>=600);P('i',y.fontStyle==='italic');P('u',und(a))}
+function fmt(p,v){if(!cu||isM(cu))return msg('請先點一段文字。');const k=cu.dataset.e;if(!part())return setCss(k,{[p]:v});
+busy=true;cu.focus({preventScroll:true});const g=getSelection();g.removeAllRanges();g.addRange(rng);document.execCommand('styleWithCSS',false,false);
+if(p==='color')document.execCommand('foreColor',false,v);else if(p==='font-size'){document.execCommand('fontSize',false,7);cu.querySelectorAll('font[size="7"]').forEach(f=>{f.removeAttribute('size');f.style.fontSize=v;f.querySelectorAll('[style]').forEach(x=>x.style.fontSize='')});cu.querySelectorAll('span').forEach(f=>{if(/^(xxx-large|-webkit-xxx-large)$/.test(f.style.fontSize))f.style.fontSize=v})}else document.execCommand({'font-weight':'bold','font-style':'italic','text-decoration':'underline'}[p]);
+busy=false;last='';if(g.rangeCount)rng=g.getRangeAt(0).cloneRange();changed(cu);tool()}
+const FA={add(){const s=cur(),k=s.dataset.id+'.n'+Date.now().toString(36);push('');st.nw.push(k);st.edits[k]={o:'',n:'輸入文字'};const n=st.nw.filter(x=>pid(x)===s.dataset.id).length-1;st.css[k]={o:'',p:{left:480+n%6*30+'px',top:380+n%6*30+'px',width:'640px','font-size':'40px'}};applyAll();save();const e=U.get(k);e.focus();getSelection().selectAllChildren(e);stat()},
+dn(){size(-4)},up(){size(4)},b(){fmt('font-weight',+getComputedStyle(anchor()).fontWeight>=600?'400':'700')},i(){fmt('font-style',getComputedStyle(anchor()).fontStyle==='italic'?'normal':'italic')},u(){fmt('text-decoration',und(anchor())?'none':'underline')},
+left(){al('left')},center(){al('center')},right(){al('right')},
+clr(){const k=cu.dataset.e;push('');cu.innerHTML=val(cu).replace(/<\/?(span|em|u)[^>]*>/g,'');mark(k,val(cu));const c=st.css[k];if(c){['color','font-weight','font-style','text-decoration','text-align',...(k.includes('.n')?[]:['font-size'])].forEach(p=>delete c.p[p]);if(!Object.keys(c.p).length)delete st.css[k]}rng=null;restyle(cu);save();stat()},
+auto(){const b=box();if(!b)return;const k=gk(b),z=zo(b);if(!st.css[k])return msg('這個方框沒有調整過大小。');const n=Object.fromEntries(GP.map(p=>[p,null]));if(k.includes('.n')||b.matches('.tb')){n.width='640px';const c=st.css[k].p;for(const p of['left','top'])if(c[p])n[p]=Math.round(parseFloat(c[p])*z)+'px'}if(st.css[k].p.display==='inline-block')n.display=null;setCss(k,n)}};
+function fsz(v){fmt('font-size',+(Math.max(10,Math.min(300,v))/za(anchor())).toFixed(1)+'px')}
+function size(d){if(cu&&!isM(cu)){const a=anchor();fsz(Math.round(parseFloat(getComputedStyle(a).fontSize)*za(a))+d)}}
+function al(v){const i=getComputedStyle(cu).display.startsWith('inline')&&!st.css[cu.dataset.e]?.p.width,b=cu.parentElement.closest('[data-b]');if(i&&b)setCss(b.dataset.b,{'text-align':v});else setCss(cu.dataset.e,{'text-align':v})}
+fm.addEventListener('mousedown',e=>{if(!e.target.matches('input'))e.preventDefault()});fm.addEventListener('click',e=>{const b=e.target.closest('[data-f]');if(b)FA[b.dataset.f]()});
+sz.addEventListener('change',()=>{const v=+sz.value;if(v>=10&&v<=300)fsz(v);else tool()});Q('edcc').addEventListener('change',e=>fmt('color',e.target.value));
+[['白','#ffffff'],['金','#ffd25a'],['粉','#ff7dbb'],['綠','#4dffb0'],['藍','#7fd6ff'],['紅','#ff5a5a'],['深紫','#2b0a52']].forEach(([n,c])=>{const b=document.createElement('button');b.className='c';b.style.background=c;b.title=n;b.setAttribute('aria-label','文字顏色'+n);b.onclick=()=>fmt('color',c);Q('edcs').append(b)});
+// ---- 方框 ----
+function frame(){const b=mode==='edit'&&box();if(!b){fr.hidden=true;return}const r=b.getBoundingClientRect(),t=b.classList.contains('tb');fr.hidden=false;Object.assign(fr.style,{left:r.left-2+'px',top:r.top-2+'px',width:r.width+4+'px',height:r.height+4+'px'});fr.querySelector('.mvb').hidden=!t&&!isM(b)&&!b.closest('[data-m]');fr.querySelector('.del').hidden=!t;fr.classList.toggle('im',isM(b));const a=chain(),n=Math.min(lv,a.length-1);fr.querySelector('.sel').hidden=a.length<2;fr.querySelector('.sel').textContent=n<a.length-1?(isM(a[n+1])?'選人物':'選外框'):'選回文字';fr.classList.toggle('out',n>0);fr.classList.toggle('low',r.top<150)}
+fr.addEventListener('mousedown',e=>e.preventDefault());
+stage.addEventListener('pointerdown',e=>{if(mode!=='edit'||e.button)return;const m=e.target.tagName==='IMG'&&e.target.closest('[data-m]');if(!m)return;document.activeElement?.blur();getSelection().removeAllRanges();cu=m;rng=null;lv=0;last='';frame();tool();pull(e,'mv',m)});
+fr.addEventListener('pointerdown',e=>{const h=e.target.dataset.h,b=box();if(h&&b)pull(e,h,b)});
+function pull(e,h,b){e.preventDefault();e.target.setPointerCapture(e.pointerId);const g=G(),x=e.clientX,y=e.clientY,o=geo(b),k=gk(b),id='drag'+Date.now();
+const mv=v=>{const dx=(v.clientX-x)/g,dy=(v.clientY-y)/g;if(Math.abs(dx)<(h==='mv'?4:1)&&Math.abs(dy)<(h==='mv'?4:1)&&last!==id)return;shape(b,k,h,dx,dy,o,id)},up=()=>{e.target.removeEventListener('pointermove',mv);last=''};e.target.addEventListener('pointermove',mv);e.target.addEventListener('pointerup',up,{once:true});e.target.addEventListener('pointercancel',up,{once:true})}
+// 右邊改寬、下方改高、右下角連字一起等比例縮放。o 是拖曳前的實際大小
+function shape(b,k,h,dx,dy,o,id){const p={},px=v=>Math.round(v)+'px',C=(v,a,z)=>Math.max(a,Math.min(z,v)),tb=b.matches('.tb'),par=o.za/o.z,pd=getComputedStyle(b.parentElement),cell=pd.display.includes('grid')||pd.display.includes('flex')&&pd.flexDirection.startsWith('row')&&pd.alignItems==='normal';
+const im=isM(b)||!!b.closest('.ajie'),k0=o.za*o.sa/o.s;
+if(im&&h==='mv'){const c=o.t??=(getComputedStyle(b).translate.match(/-?[\d.]+/g)||[0,0]).map(Number);const X=C(o.x+dx,60-o.w,SW-60),Y=C(o.y+dy,60-o.h,SH-60);p.translate=px((c[0]||0)+(X-o.x)/k0)+' '+px((c[1]||0)+(Y-o.y)/k0)}
+else if(im&&h==='se'){const f=Math.abs(dx)/o.w>Math.abs(dy)/o.h?1+dx/o.w:1+dy/o.h;p.scale=C(o.s*f,.15,5).toFixed(3).replace(/\.?0+$/,'');p['transform-origin']='0 0'}
+else if(h==='mv'){p.left=px(C(o.x+dx,0,SW-60)/o.z);p.top=px(C(o.y+dy,0,SH-40)/o.z)}
+else{const cs=getComputedStyle(b),wide=()=>{p['max-width']='none';if(cs.display==='inline')p.display='inline-block';if(pd.display.includes('flex')&&pd.flexDirection.startsWith('row'))p.flex='none';if(cs.whiteSpace==='nowrap'&&h==='e')p['white-space']='normal'};
+if(h==='e'){p.width=px(C(o.w+dx,30,SW)/o.za/o.sa);wide()}
+else if(h==='s'){p[/^(TABLE|TD|TH)$/.test(b.tagName)?'height':'min-height']=px(C(o.h+dy,16,SH)/o.za/o.sa);if(cs.display==='inline')p.display='inline-block';if(cell)p['align-self']='start'}
+else{const f=C(Math.abs(dx)/o.w>Math.abs(dy)/o.h?1+dx/o.w:1+dy/o.h,.2/o.z,6/o.z),z=C(o.z*f,.2,6);p.zoom=z.toFixed(3).replace(/\.?0+$/,'');p.width=Math.ceil(o.w/o.za)+2+'px';wide();if(cell)p['align-self']='start';if(tb){p.left=px(o.x/z);p.top=px(o.y/z)}}}
+lastT=Date.now();setCss(k,p,id)}
+fr.querySelector('.sel').onclick=()=>{const n=chain().length;lv=lv>=n-1?0:lv+1;frame()};
+fr.querySelector('.del').onclick=()=>{const b=box(),k=gk(b);if(k.includes('.n')){push('');st.nw=st.nw.filter(x=>x!==k);delete st.edits[k];delete st.css[k];applyAll();save()}else setCss(k,{display:'none'});cu=rng=null;stat();msg('已刪除文字方塊。按「復原」可以找回。')};
+// ---- Story Board ----
+const ord=()=>st.order||IDS,name=s=>s.dataset.t||(s.querySelector('h1,h2')||s).innerHTML.replace(/<br>/g,' ').replace(/<[^>]+>/g,'').replace(/&amp;/g,'&').replace(/&lt;/g,'<').replace(/&gt;/g,'>').trim();
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x)e.textContent=x;return e};
+function card(id){const s=BY[id],c=el('div','bdc'),h=el('div','h'),t=el('div','t'),r=el('div','r'),x=el('textarea');c.dataset.id=id;h.append(el('span','',''),el('em'));
+const f=el('div'),k=s.cloneNode(true);f.id='stage';k.classList.remove('on');k.querySelectorAll('aside,script').forEach(e=>e.remove());k.querySelectorAll('[id]').forEach(e=>e.removeAttribute('id'));k.inert=true;f.append(k);t.append(f);t.draggable=true;t.title='拖曳換順序';
+[['←','往前移',-1],['→','往後移',1],['','',0]].forEach(([a,l,d])=>{const b=el('button','edb',a);if(l)b.setAttribute('aria-label',l);b.dataset.d=d;r.append(b)});
+x.placeholder='想改圖？寫一句話，例如：人物換成拿麥克風';x.setAttribute('aria-label','改圖需求');x.value=st.img[id]||'';x.oninput=()=>{if(x.value.trim())st.img[id]=x.value;else delete st.img[id];save()};c.append(h,t,r,x);return c}
+function label(){[...deck.children].forEach((c,i,a)=>{const o=IDS.indexOf(c.dataset.id);c.querySelector(':scope>.h span').textContent=`${i+1}. ${name(BY[c.dataset.id])}`;c.querySelector(':scope>.h em').textContent=o===i?'':`原第 ${o+1} 頁`;c.classList.toggle('mv',o!==i);const b=c.querySelectorAll(':scope>.r button');b[0].hidden=b[1].hidden=false;b[0].disabled=!i;b[1].disabled=i===a.length-1;b[2].textContent='停車場'});
+[...lot.children].forEach(c=>{const o=IDS.indexOf(c.dataset.id);c.querySelector(':scope>.h span').textContent=name(BY[c.dataset.id]);c.querySelector(':scope>.h em').textContent=`原第 ${o+1} 頁`;c.classList.remove('mv');const b=c.querySelectorAll(':scope>.r button');b[0].hidden=b[1].hidden=true;b[2].textContent='放回簡報'})}
+function draw(){const have=new Map([...bd.querySelectorAll('.bdc')].map(c=>[c.dataset.id,c])),g=i=>have.get(i)||card(i);deck.replaceChildren(...ord().map(g));lot.replaceChildren(...st.park.map(g));label()}
+function commit(o,p){if(!o.length){draw();return msg('簡報至少要保留一頁。')}const a=JSON.stringify([ord(),st.park]);if(a===JSON.stringify([o,p]))return draw();bundo.push(a);st.order=o;st.park=p;same();save();draw()}
+const ids=l=>[...l.children].map(c=>c.dataset.id);
+bd.addEventListener('click',e=>{const b=e.target.closest('.bdc>.r button');if(!b)return;const id=b.closest('.bdc').dataset.id,d=+b.dataset.d;let o=[...ord()],p=[...st.park],i=o.indexOf(id);if(d)o.splice(i+d,0,o.splice(i,1)[0]);else if(i>=0){o.splice(i,1);p.push(id)}else{p=p.filter(x=>x!==id);const n=IDS.indexOf(id);let j=o.findIndex(x=>IDS.indexOf(x)>n);o.splice(j<0?o.length:j,0,id)}commit(o,p);if(d)deck.querySelector(`[data-id="${id}"]`)?.querySelector(`[data-d="${d}"]`).focus()});
+let dg=null,ok=false;
+bd.addEventListener('dragstart',e=>{const t=e.target.closest?.('.t');if(!t)return;dg=t.closest('.bdc');ok=false;e.dataTransfer.effectAllowed='move';e.dataTransfer.setData('text/plain',dg.dataset.id);setTimeout(()=>dg?.classList.add('drag'))});
+bd.addEventListener('dragover',e=>{if(!dg)return;const z=e.target.closest('.pk')?lot:e.target.closest('.deck');if(!z)return;e.preventDefault();e.dataTransfer.dropEffect='move';
+const y=z.getBoundingClientRect();if(e.clientY<y.top+60)z.scrollTop-=14;else if(e.clientY>y.bottom-60)z.scrollTop+=14;
+const c=e.target.closest('.bdc');if(c===dg)return;if(c){const r=c.getBoundingClientRect(),af=z===lot?e.clientY>r.top+r.height/2:e.clientX>r.left+r.width/2,ref=af?c.nextSibling:c;if(ref!==dg&&dg.nextSibling!==ref||dg.parentNode!==z)z.insertBefore(dg,ref===dg?dg.nextSibling:ref)}else if(dg.parentNode!==z)z.append(dg)});
+bd.addEventListener('drop',e=>{if(dg){e.preventDefault();ok=true}});
+bd.addEventListener('dragend',()=>{if(!dg)return;dg.classList.remove('drag');dg=null;ok?commit(ids(deck),ids(lot)):draw()});
+// ---- 匯出 ----
+const pg=i=>`第 ${IDS.indexOf(i)+1} 頁「${name(BY[i]).slice(0,24)}」`,tx=h=>{const t=document.createElement('textarea');t.innerHTML=h.replace(/<br>/g,'／').replace(/<[^>]*>/g,'').replace(/\n/g,'／');return t.value};
+function list(){const d=new Date(),z=n=>String(n).padStart(2,'0'),stamp=`${d.getFullYear()}${z(d.getMonth()+1)}${z(d.getDate())}-${z(d.getHours())}${z(d.getMinutes())}`,exportId=stamp+'-'+Math.random().toString(36).slice(2,8);
+const NM={'font-size':'字級','color':'顏色','font-weight':'粗細','font-style':'斜體','text-decoration':'底線','text-align':'對齊','width':'寬','min-height':'高','height':'高','left':'左','top':'上','zoom':'縮放','scale':'縮放','translate':'移動'},ds=p=>Object.entries(p).filter(([a])=>NM[a]).map(([a,v])=>NM[a]+' '+v).join('、'),CK=Object.keys(st.css).filter(k=>!k.includes('.n')),NW=st.nw.filter(k=>st.edits[k]);
+const E=[...U.keys()].filter(k=>st.edits[k]&&!k.includes('.n')),G=IDS.filter(i=>st.img[i]?.trim()),L=['# 簡報修改清單','','簡報：'+C.title,`匯出時間：${d.toLocaleString('zh-TW')}`,'請依「教學簡報/線上簡報_編輯工具/使用說明.md」寫回，檢查後更新簡報。頁碼都是修改前的頁碼。',''];
+L.push(`## 改文字（${E.length} 處）`);E.forEach(k=>{const v=st.edits[k];L.push(`- ${pg(k.split('.')[0])}${U.get(k).tagName==='ASIDE'?'備註':''}`,`  - 原文：${tx(v.o)}`,`  - 改成：${tx(v.n)||'（刪除）'}`)});if(!E.length)L.push('沒有修改');
+L.push('',`## 改格式與方框（${CK.length} 處）`);CK.forEach(k=>L.push(`- ${pg(pid(k))}${isM(tgt(k))?'圖片':''}「${(tgt(k).textContent.trim()||'圖片').slice(0,20)}」：${ds(st.css[k].p)}`));if(!CK.length)L.push('沒有修改');
+L.push('',`## 新增文字方塊（${NW.length} 個）`);NW.forEach(k=>L.push(`- ${pg(pid(k))}：${tx(st.edits[k].n)}`));if(!NW.length)L.push('沒有');
+L.push('','## 新的頁面順序');if(st.order)st.order.forEach((i,n)=>L.push(`${n+1}. 原${pg(i)}`));else L.push('沒有修改');
+L.push('',`## 停車場（${st.park.length} 頁）`);st.park.forEach(i=>L.push('- '+pg(i)));if(!st.park.length)L.push('沒有');
+L.push('',`## 改圖需求（${G.length} 頁）`);G.forEach(i=>L.push(`- ${pg(i)}：${st.img[i].trim()}`));if(!G.length)L.push('沒有');
+if(st.stale.length){L.push('','## 和新版對不上的舊修改（請和我確認，不要直接寫回）');st.stale.forEach(v=>L.push(`- 原文：${tx(v.o)}`,`  改成：${tx(v.n)}`))}
+const J={deck:C.id,exportId,base:C.base,edits:E.map(k=>({id:k,old:st.edits[k].o,new:st.edits[k].n})),css:CK.map(k=>({id:k,css:st.css[k].p})),new:NW.map(k=>({page:pid(k),html:st.edits[k].n,css:st.css[k].p})),order:st.order,park:st.park,img:Object.fromEntries(G.map(i=>[i,st.img[i].trim()]))};
+L.push('','## 給程式使用的資料（請不要修改）','```json',JSON.stringify(J),'```','');
+st.exp[exportId]={nw:NW,css:Object.fromEntries(Object.keys(st.css).map(k=>[k,JSON.stringify(st.css[k].p)])),edits:Object.fromEntries([...E,...NW].map(k=>[k,st.edits[k].n])),img:{...st.img},sg:JSON.stringify([st.order,st.park])};const K=Object.keys(st.exp);while(K.length>8)delete st.exp[K.shift()];save();return{t:L.join('\n'),stamp}}
+async function copy(){if(!count())return msg('還沒有任何修改。');const{t}=list();try{await navigator.clipboard.writeText(t);msg('已複製修改清單。請貼到對話框交給 AI。')}catch(e){const a=out.querySelector('textarea');a.value=t;out.showModal();a.select()}}
+function down(){if(!count())return msg('還沒有任何修改。');const{t,stamp}=list(),a=document.createElement('a');a.href=URL.createObjectURL(new Blob([t],{type:'text/markdown'}));a.download=`簡報修改清單_${stamp}.md`;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),9000);msg('已下載修改清單。請把檔案交給 AI。')}
+const ACT={undo:doUndo,redo:doRedo,reset,board:()=>go('board'),edit:()=>go('edit'),copy,save:down,close:leave,lock:()=>{leave();open=false;msg('已鎖定。下次編輯要再輸入密碼。')},bundo:()=>{const a=bundo.pop();if(!a)return msg('沒有可以復原的順序修改了。');[st.order,st.park]=JSON.parse(a);same();save();draw()},breset:()=>commit([...IDS],[])};
+[bar,bd].forEach(r=>r.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(b)ACT[b.dataset.a]()}));
+// ---- 鍵盤與滑鼠：編輯時不觸發翻頁、測驗、連結 ----
+addEventListener('keydown',e=>{const cmp=e.isComposing||e.keyCode===229,t=e.target,inp=t.matches?.('input,textarea,select')||t.isContentEditable,mod=e.metaKey||e.ctrlKey||e.altKey;
+if(pw.open||out.open){e.stopImmediatePropagation();return}
+if(mode&&e.key==='Escape'){e.stopImmediatePropagation();if(!cmp){e.preventDefault();leave()}return}
+if(mode==='edit'&&(e.metaKey||e.ctrlKey)&&!cmp){if(e.code==='KeyZ'){e.preventDefault();e.stopImmediatePropagation();e.shiftKey?doRedo():doUndo();return}if(/^Key[BIU]$/.test(e.code)&&t.isContentEditable){e.preventDefault();e.stopImmediatePropagation();FA[e.code[3].toLowerCase()]();return}}
+if(mode==='edit'&&t.closest?.('#edfr')){const D={ArrowLeft:[-10,0],ArrowRight:[10,0],ArrowUp:[0,-10],ArrowDown:[0,10]}[e.key],b=box();if(D&&b&&t.dataset.h){e.preventDefault();e.stopImmediatePropagation();shape(b,gk(b),t.dataset.h,D[0],D[1],geo(b),'key');return}}
+if(mode==='edit'&&t.isContentEditable){e.stopImmediatePropagation();if(cmp)return;if(e.key==='Enter'){e.preventDefault();document.execCommand('insertLineBreak')}else if(e.key===' '&&t.closest('button')){e.preventDefault();document.execCommand('insertText',false,' ')}return}
+if(inp){if(mode)e.stopImmediatePropagation();return}
+if(!mod&&!e.repeat&&(e.code==='KeyE'||e.code==='KeyB')){e.preventDefault();e.stopImmediatePropagation();const m=e.code==='KeyE'?'edit':'board';if(m!==mode)ask(m);return}
+if(mode==='board')e.stopImmediatePropagation()},true);
+addEventListener('keyup',e=>{if(mode==='edit'&&e.target.closest?.('#stage button')){e.preventDefault();e.stopImmediatePropagation()}},true);
+addEventListener('click',e=>{if(mode==='edit'&&stage.contains(e.target)){e.preventDefault();e.stopImmediatePropagation()}},true);
+['touchstart','touchend'].forEach(n=>addEventListener(n,e=>{if(mode||pw.open)e.stopImmediatePropagation()},true));
+})();
+</script>
+
+<!-- 上課工具：畫筆、文字、放大鏡、聚焦。按鈕都放在畫面下方，不蓋住簡報 -->
+<style>
+body.ink #prog,body.ink #mb,body.ink #nb,body.ink #fs,body.ink #ikopen{display:none}
+#iktools{display:flex;align-items:center;gap:5px;flex:1;min-width:0;overflow-x:auto;scrollbar-width:none;font-size:15px}#iktools[hidden]{display:none}
+#bar #iktools button{min-width:0;padding:0 9px;font-size:15px;white-space:nowrap;flex:none}#bar #iktools button[aria-pressed=true]{background:#FFC93C;color:#2B0A52;border-color:#FFC93C}
+#bar #iktools .ikc{width:26px;height:26px;border-radius:50%;padding:0;border:2px solid #8f86a5}#bar #iktools .ikc[aria-pressed=true]{outline:3px solid #fff;outline-offset:1px}
+#iktools i{width:1px;height:26px;background:rgba(255,255,255,.35);flex:none}#iktools label{display:flex;align-items:center;gap:6px;white-space:nowrap;flex:none}#iktools input[type=range]{width:96px;accent-color:#FFC93C}#iktools input[type=color]{width:32px;height:30px;padding:1px;border:1px solid #8f86a5;border-radius:6px;background:none;flex:none}#iktools output{min-width:2.4em}
+#ikl{position:absolute;inset:0;z-index:6;pointer-events:none}#ikl.on{pointer-events:auto;touch-action:none;cursor:crosshair}#ikl.tx{cursor:text}#ikl.er{cursor:cell}
+.ikp{position:absolute;inset:0;display:none}.ikp.on{display:block}.ikp svg{position:absolute;inset:0;width:100%;height:100%;overflow:hidden;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.ikt{position:absolute;min-width:20px;font-weight:700;line-height:1.35;white-space:pre-wrap;overflow-wrap:anywhere;outline:none}#ikl.tx .ikt{outline:2px dashed rgba(255,201,60,.8);outline-offset:4px;cursor:move}#ikl.tx .ikt:focus{outline:3px solid #4DA3FF;cursor:text}
+#iklens{position:fixed;width:380px;height:380px;border-radius:50%;overflow:hidden;border:5px solid #FFC93C;box-shadow:0 8px 30px rgba(0,0,0,.55);pointer-events:none;z-index:8;background:#12022A}#iklens>#stage{pointer-events:none}#iklens *,#iklens *::before{animation:none!important}
+#ikspot{position:fixed;inset:0 0 54px;z-index:7;pointer-events:none}
+@media(max-width:1420px){#iktools{gap:3px}#bar #iktools button{padding:0 6px;font-size:14px}#bar #iktools .ikc{width:22px;height:22px;padding:0}#iktools input[type=range]{width:64px}body.ink #bar{gap:6px;padding:0 8px}body.ink #bar>button{padding:0 8px;min-width:36px}}
+@media(max-width:1180px){body.ink #bar{height:100px;flex-wrap:wrap;align-content:center}body.ink #view{bottom:100px}body.ink #ikspot{bottom:100px}#iktools{flex:0 0 100%;order:9}#iktools input[type=range]{width:48px}}
+@media print{#iklens,#ikspot,#ikl{display:none!important}}
+</style>
+<script>
+(()=>{if(document.documentElement.classList.contains('notool'))return;const Q=i=>document.getElementById(i),stage=Q('stage'),SW=stage.offsetWidth,SH=stage.offsetHeight,view=Q('view'),P=[...stage.querySelectorAll(':scope>section')],bar=Q('bar'),NS='http://www.w3.org/2000/svg';
+const mk=(t,p={},...k)=>{const e=document.createElement(t);for(const[a,v]of Object.entries(p))a in e&&a!=='role'?e[a]=v:e.setAttribute(a,v);e.append(...k);return e};
+const op=mk('button',{id:'ikopen',textContent:'上課工具',title:'快速鍵 P'});bar.insertBefore(op,Q('mb'));
+const box=mk('div',{id:'iktools',hidden:true,role:'toolbar','aria-label':'上課工具'});bar.append(box);
+const T={cur:'游標',pen:'畫筆',hi:'螢光筆',line:'直線',arrow:'箭頭',rect:'方框',oval:'圓圈',text:'文字',er:'橡皮擦',mag:'放大鏡',spot:'聚焦'};
+// 每種工具各自記住大小：[名稱, 最小, 最大, 目前, 間隔]
+const Z={pen:['粗細',2,30,6,1],hi:['粗細',14,70,34,2],line:['粗細',2,30,6,1],arrow:['粗細',2,30,6,1],rect:['粗細',2,30,6,1],oval:['粗細',2,30,6,1],text:['字級',24,140,48,4],mag:['倍率',1.5,4,2,.25],spot:['範圍',80,500,200,10]};
+const B={},add=(k,t)=>{const b=mk('button',{textContent:t});b.dataset.t=k;box.append(b);return b},sep=()=>box.append(mk('i'));
+for(const k in T){if(k==='pen'||k==='mag')sep();B[k]=add(k,T[k])}sep();
+let tool='cur',color='#ff3b3b',on=false,pt={x:innerWidth/2,y:(innerHeight-54)/2},ed=null;
+const CS=[['紅','#ff3b3b'],['黃','#ffd60a'],['綠','#2ee66b'],['藍','#36a3ff'],['白','#ffffff'],['黑','#111111']].map(([n,c])=>{const b=mk('button',{className:'ikc',title:n});b.setAttribute('aria-label','顏色'+n);b.style.background=c;b.dataset.c=c;box.append(b);return b});
+const cc=mk('input',{type:'color',value:'#ff7dbb'});cc.setAttribute('aria-label','其他顏色');box.append(cc);
+const rg=mk('input',{type:'range'}),rl=mk('span'),ro=mk('output'),lb=mk('label',{},rl,rg,ro);box.append(lb);sep();
+const bu=add('undo','復原'),bc=add('clear','清除'),bx=add('close','收起');
+const L=mk('div',{id:'ikl'});stage.append(L);
+const pages=new Map(P.map(s=>{const d=mk('div',{className:'ikp'}),v=document.createElementNS(NS,'svg');v.setAttribute('viewBox',`0 0 ${SW} ${SH}`);d.append(v);L.append(d);return[s,{d,h:[]}]}));
+const cur=()=>P.find(s=>s.classList.contains('on')),pg=()=>pages.get(cur()),svg=()=>pg().d.querySelector('svg');
+const lens=mk('div',{id:'iklens',hidden:true}),spot=mk('div',{id:'ikspot',hidden:true});document.body.append(lens,spot);
+const keep=()=>{const p=pg();p.h.push(p.d.innerHTML);if(p.h.length>60)p.h.shift()};
+const pos=e=>{const r=stage.getBoundingClientRect(),k=r.width/SW;return[(e.clientX-r.left)/k,(e.clientY-r.top)/k]};
+const draws=t=>!['cur','mag','spot'].includes(t);
+function ui(){for(const k in B)B[k].setAttribute('aria-pressed',k===tool);CS.forEach(b=>b.setAttribute('aria-pressed',b.dataset.c===color));const z=Z[tool];lb.hidden=!z;if(z){rl.textContent=z[0];rg.min=z[1];rg.max=z[2];rg.step=z[4];rg.value=z[3];rg.setAttribute('aria-label',z[0]);ro.textContent=z[3]+(tool==='mag'?' 倍':'')}const c=draws(tool)&&tool!=='er';CS.forEach(b=>b.hidden=!c);cc.hidden=!c;
+L.className=on&&draws(tool)?'on '+(tool==='text'?'tx':tool==='er'?'er':''):'';lens.hidden=!(on&&tool==='mag');spot.hidden=!(on&&tool==='spot');if(!lens.hidden)copy();move()}
+function pick(t){done();tool=t;ui()}
+function show(v){done();on=v;document.body.classList.toggle('ink',v);box.hidden=!v;if(v){Q('menu').hidden=Q('note').hidden=true}else tool='cur';dispatchEvent(new Event('resize'));ui()}
+function page(){const s=cur();pages.forEach((p,k)=>p.d.classList.toggle('on',k===s));if(!lens.hidden)copy()}
+// ---- 放大鏡與聚焦 ----
+function copy(){const f=mk('div',{id:'stage'}),s=cur().cloneNode(true),d=pg().d.cloneNode(true);s.querySelectorAll('aside,script').forEach(e=>e.remove());[s,...s.querySelectorAll('[id]')].forEach(e=>e.removeAttribute('id'));d.style.zIndex=6;f.append(s,d);f.style.transformOrigin='0 0';f.inert=true;lens.replaceChildren(f);move()}
+function move(){if(!on)return;if(!lens.hidden&&lens.firstChild){const r=stage.getBoundingClientRect(),k=r.width/SW,z=Z.mag[3],R=185;lens.style.left=pt.x-190+'px';lens.style.top=pt.y-190+'px';lens.firstChild.style.transform=`translate(${R-(pt.x-r.left)*z}px,${R-(pt.y-r.top)*z}px) scale(${k*z})`}
+if(!spot.hidden){const R=Z.spot[3]*stage.getBoundingClientRect().width/SW;spot.style.background=`radial-gradient(circle at ${pt.x}px ${pt.y}px,transparent ${R}px,rgba(5,0,15,.82) ${R+3}px)`}}
+addEventListener('pointermove',e=>{if(!on||e.clientY>bar.getBoundingClientRect().top)return;pt={x:e.clientX,y:e.clientY};move()},{passive:true});
+addEventListener('pointerdown',e=>{if(on&&!bar.contains(e.target)){pt={x:e.clientX,y:e.clientY};move()}},true);
+addEventListener('click',()=>{if(!lens.hidden)setTimeout(copy,30)});addEventListener('resize',()=>requestAnimationFrame(move));
+addEventListener('wheel',e=>{if(!on||tool!=='mag'&&tool!=='spot'||bar.contains(e.target))return;e.preventDefault();const z=Z[tool];z[3]=Math.max(z[1],Math.min(z[2],z[3]-Math.sign(e.deltaY)*z[4]));ui()},{passive:false});
+// ---- 畫圖 ----
+let g=null;const el=(n,a)=>{const e=document.createElementNS(NS,n);for(const k in a)e.setAttribute(k,a[k]);return e};
+const path=p=>{if(p.length<3)return`M${p[0]}L${p.at(-1)}`;let d=`M${p[0]}`;for(let i=1;i<p.length-1;i++)d+=`Q${p[i]} ${(p[i][0]+p[i+1][0])/2},${(p[i][1]+p[i+1][1])/2}`;return d+`L${p.at(-1)}`};
+function shape(e,a,b){const w=Z[tool][3];let[x,y]=a,[X,Y]=b;if(tool==='rect'){e.setAttribute('x',Math.min(x,X));e.setAttribute('y',Math.min(y,Y));e.setAttribute('width',Math.abs(X-x));e.setAttribute('height',Math.abs(Y-y))}else if(tool==='oval'){e.setAttribute('cx',(x+X)/2);e.setAttribute('cy',(y+Y)/2);e.setAttribute('rx',Math.abs(X-x)/2);e.setAttribute('ry',Math.abs(Y-y)/2)}else{if(Math.abs(Y-y)<Math.abs(X-x)*.05)Y=y;else if(Math.abs(X-x)<Math.abs(Y-y)*.05)X=x;let d=`M${x},${y}L${X},${Y}`;if(tool==='arrow'){const t=Math.atan2(Y-y,X-x),h=14+w*3;for(const s of[-1,1])d+=`M${X},${Y}L${X-h*Math.cos(t+s*.5)},${Y-h*Math.sin(t+s*.5)}`}e.setAttribute('d',d)}}
+function erase(e){const k=stage.getBoundingClientRect().width/SW,r=10*k;for(const[a,b]of[[0,0],[r,0],[-r,0],[0,r],[0,-r]]){const t=document.elementFromPoint(e.clientX+a,e.clientY+b),q=t?.closest?.('.ikp svg>*,.ikt');if(q){if(!g.k){keep();g.k=1}q.remove()}}}
+L.addEventListener('pointerdown',e=>{if(e.button||g)return;const p=pos(e);if(tool==='text'){const t=e.target.closest('.ikt');if(t===ed&&t)return;e.preventDefault();done();if(t)g={id:e.pointerId,t,p,x:t.offsetLeft,y:t.offsetTop};else write(p);if(!g)return}else{e.preventDefault();g={id:e.pointerId,p,a:[p]};if(tool==='er')erase(e);else{keep();const s={stroke:color,'stroke-width':Z[tool][3]};if(tool==='hi')s.opacity=.42;g.e=el({rect:'rect',oval:'ellipse'}[tool]||'path',s);svg().append(g.e);if(tool==='pen'||tool==='hi')g.e.setAttribute('d',path([p,p]))}}L.setPointerCapture(e.pointerId)});
+L.addEventListener('pointermove',e=>{if(!g||e.pointerId!==g.id)return;const p=pos(e);if(g.t){if(!g.m&&Math.hypot(p[0]-g.p[0],p[1]-g.p[1])<6)return;if(!g.m){keep();g.m=1}g.t.style.left=g.x+p[0]-g.p[0]+'px';g.t.style.top=g.y+p[1]-g.p[1]+'px'}else if(tool==='er')erase(e);else if(tool==='pen'||tool==='hi'){const c=e.getCoalescedEvents?.()||[];(c.length?c:[e]).forEach(v=>g.a.push(pos(v).map(n=>+n.toFixed(1))));g.e.setAttribute('d',path(g.a))}else{shape(g.e,g.p,p);g.m=1}});
+const upp=e=>{if(!g||e.pointerId!==g.id)return;if(g.t&&!g.m)edit(g.t);else if(g.e&&!g.m&&tool!=='pen'&&tool!=='hi'){g.e.remove();pg().h.pop()}g=null};L.addEventListener('pointerup',upp);L.addEventListener('pointercancel',upp);
+// ---- 文字 ----
+function write([x,y]){const t=mk('div',{className:'ikt'}),f=Z.text[3];Object.assign(t.style,{left:Math.min(x,SW-60)+'px',top:Math.max(0,Math.min(y-f*.7,SH-f*1.4))+'px',maxWidth:Math.max(60,SW-10-x)+'px',color,fontSize:f+'px'});keep();pg().d.append(t);edit(t,1)}
+function edit(t,isNew){if(!isNew)keep();ed=t;ed.o=isNew?null:t.outerHTML;t.contentEditable='true';t.spellcheck=false;setTimeout(()=>{t.focus();const s=getSelection();s.selectAllChildren(t);s.collapseToEnd()});if(!isNew){color=rgb(t.style.color);Z.text[3]=parseFloat(t.style.fontSize);ui()}}
+const rgb=c=>{const m=c.match(/\d+/g);return m&&c[0]!=='#'?'#'+m.slice(0,3).map(n=>(+n).toString(16).padStart(2,'0')).join(''):c};
+function done(){if(!ed)return;const t=ed;ed=null;t.removeAttribute('contenteditable');t.removeAttribute('spellcheck');const x=t.innerText.replace(/\n+$/,'');t.textContent=x;const p=[...pages.values()].find(p=>p.d.contains(t));if(!x.trim()){t.remove();if(t.o===null||t.o===undefined)p?.h.pop()}else if(t.o===t.outerHTML)p?.h.pop();t.blur()}
+L.addEventListener('paste',e=>{if(!ed)return;e.preventDefault();document.execCommand('insertText',false,e.clipboardData.getData('text/plain'))});
+// ---- 按鈕 ----
+op.onclick=()=>show(true);box.addEventListener('mousedown',e=>{if(e.target.matches('button'))e.preventDefault()});
+function setc(c){color=c;if(ed)ed.style.color=c;ui()}
+box.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const k=b.dataset.t;if(b.dataset.c)setc(b.dataset.c);else if(k==='close')show(false);else if(k==='undo'){done();const p=pg(),h=p.h.pop();if(h!==undefined)p.d.innerHTML=h}else if(k==='clear'){done();const p=pg();if(p.d.querySelector('svg>*,.ikt')){keep();p.d.querySelectorAll('svg>*,.ikt').forEach(x=>x.remove())}}else pick(k);b.blur()});
+cc.oninput=()=>setc(cc.value);rg.oninput=()=>{Z[tool][3]=+rg.value;if(ed&&tool==='text')ed.style.fontSize=rg.value+'px';ro.textContent=rg.value+(tool==='mag'?' 倍':'');move()};rg.onchange=()=>{if(ed)ed.focus();else rg.blur()};
+addEventListener('deck-edit',()=>{if(on)show(false)});
+addEventListener('keydown',e=>{const t=e.target,cmp=e.isComposing||e.keyCode===229;if(document.querySelector('dialog[open]')||document.body.classList.contains('eding')||Q('edbd')&&!Q('edbd').hidden)return;
+if(ed&&ed.contains(t)){e.stopImmediatePropagation();if(e.key==='Escape'&&!cmp)done();else if(e.key==='Enter'&&!cmp){e.preventDefault();document.execCommand('insertLineBreak')}return}
+if(t.matches?.('input:not([type=range]):not([type=color]),textarea,select')||t.isContentEditable)return;
+if(on&&e.key==='Escape'){e.stopImmediatePropagation();tool==='cur'?show(false):pick('cur');return}
+if(on&&(e.metaKey||e.ctrlKey)&&e.code==='KeyZ'){e.preventDefault();bu.click();return}
+if(e.code==='KeyP'&&!e.metaKey&&!e.ctrlKey&&!e.altKey&&!e.repeat){e.preventDefault();e.stopImmediatePropagation();show(!on)}},true);
+['touchstart','touchend'].forEach(n=>addEventListener(n,e=>{if(on&&tool!=='cur'&&!bar.contains(e.target))e.stopImmediatePropagation()},true));
+let last;new MutationObserver(()=>{const s=cur();if(s&&s!==last){done();last=s;page()}}).observe(stage,{subtree:true,attributeFilter:['class']});last=cur();page();ui();
+})();
+</script>
+
 </body>
 </html>
